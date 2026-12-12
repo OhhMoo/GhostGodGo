@@ -1,0 +1,2151 @@
+{
+  "chapters": [
+    {
+      "id": "tutorial",
+      "eraLabel": "入职见习",
+      "years": "1870",
+      "title": "请借一尊像",
+      "masthead": "东京 · 局内通告",
+      "headline": "讲众已选定受像寺院",
+      "subhead": "1870 年 · 虚构妖怪事务局见习班次",
+      "briefingBody": "代代木讲的四名首领已向寺方请准借出道了像。各位先达也已在东京选定了迎请供奉之处。中村科长要求你立一份卷宗，好让下一任书记员能顺藤摸瓜，找到真正牵头筹办的人。",
+      "briefingArt": "meguro-pilgrims",
+      "briefingSource": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 77, 82。",
+      "briefingDocumented": "",
+      "rules": [
+        "抽取一份案卷。翻开别在卷上的图版，核对画师、地点与年份。",
+        "选定一枚印章并盖在卷面上。在正式呈交之前，你随时可以更改处置建议。",
+        "将寺方的同意与讲众筹办巡展的举措分开记述。你可向上司提出处置建议。",
+        "案卷清空后打卡退勤。到了柜台前，在你想留给下一任书记员看的抄本上签字。"
+      ],
+      "stackIds": [
+        "doryo"
+      ],
+      "defaultFollowUp": "",
+      "hearingIds": [
+        "hearing-nakamura"
+      ],
+      "nextChapterId": "era1",
+      "eraDirectiveTitle": "1870年 · 东京府文书席 · 神佛分离见习期",
+      "eraDirectiveBody": "• 此刻是明治三年（1870），正值神佛分离的年代。\n• 佛寺陆续裁并，先祖牌位正被迁往神社。\n• 布告栏上的红字决定一切印章口径——先读卷、必要时涂抹、盖章、再签字。",
+      "introYears": "1870年",
+      "governingOffice": "东京府文书席 · 神佛分离见习期",
+      "directiveBullets": [
+        "此刻是明治三年（1870），正值神佛分离的年代。",
+        "佛寺陆续裁并，先祖牌位正被迁往神社。",
+        "布告栏上的红字决定一切印章口径——先读卷、必要时涂抹、盖章、再签字。"
+      ],
+      "deskMemo": "维新才过两年。前任在案桌上留下四枚木章、一支湿笔和一方空砚。无论送来什么卷宗，布告栏上的红字就是唯一作数的真理。读卷。盖章。签字。",
+      "highlightTerms": [
+        "神佛分离",
+        "佛寺",
+        "先祖牌位",
+        "神社",
+        "红字"
+      ]
+    },
+    {
+      "id": "era1",
+      "eraLabel": "第一期",
+      "years": "1869–71",
+      "title": "是谁下令迁出的？",
+      "masthead": "妖怪事务局报 · 神祇官时期",
+      "headline": "查清仪式背后的政令",
+      "subhead": "1871 年复核 · 神祇官体制",
+      "briefingBody": "中央已颁令将佛寺与神社分立。在萨摩藩，百姓眼看着自家先人的牌位被逐一迁出寺院。此刻你案头摆着一份藩令、一页市井木版画，以及一部更古老的朝廷编年史。究竟哪一件写明了谁有权行事？",
+      "briefingArt": "memorial-tablet",
+      "briefingSource": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 55–61, 65–74。",
+      "briefingDocumented": "",
+      "rules": [
+        "将萨摩藩迁出牌位一事记为藩方政令，务必把颁令机关与命令本身一并录存。",
+        "在提议立案调查之前，先查明每则灵验传闻究竟出自谁口。",
+        "拟将版画或仪轨推荐为国祭之前，必须先核实确有官府或公家主办之据。"
+      ],
+      "stackIds": [
+        "satsuma",
+        "sekien",
+        "goryo"
+      ],
+      "defaultFollowUp": "",
+      "hearingIds": [
+        "hearing-kiyo"
+      ],
+      "nextChapterId": "era2",
+      "eraDirectiveTitle": "1869–1871年 · 神祇官",
+      "eraDirectiveBody": "• 各藩佛寺正在查封、拆毁与合并。\n• 先祖牌位须按国家祭祀令移入神社。\n• 神明名录正在重写，商业妖怪版画不得冒充礼拜。",
+      "introYears": "1869–1871年",
+      "governingOffice": "神祇官（明治初年祭政体制）",
+      "directiveBullets": [
+        "各藩佛寺正在查封、拆毁与合并。",
+        "先祖牌位须按国家祭祀令移入神社。",
+        "神明名录正在重写，商业妖怪版画不得冒充礼拜。"
+      ],
+      "deskMemo": "主事清早烧掉了旧印，新木章还带着生漆味。调查员送下什么卷宗，就按布告栏写明的口径落章。这个时代容不下有个人主见的书记员。",
+      "highlightTerms": [
+        "佛寺",
+        "先祖牌位",
+        "国家祭祀",
+        "神社",
+        "商业妖怪版画"
+      ]
+    },
+    {
+      "id": "era2",
+      "eraLabel": "第二期",
+      "years": "1873–87",
+      "title": "布告上的名目",
+      "masthead": "妖怪事务局报 · 各省案牍",
+      "headline": "细读禁令上的每一行小字",
+      "subhead": "1887 年复核 · 教部省与内务省案卷",
+      "briefingBody": "1873 年的一纸布达点名禁止了若干民间行持；郡役所的《神社明细帐》丈量着每座社殿的尺寸；一位大阪作者在书里教读者如何用手托动三足托盘；压在最底下的那份卷宗，则关乎一名为越诉义民建祠的乡人。",
+      "briefingArt": "calligraphy",
+      "briefingSource": "Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81；内务省达乙第 31 号（1879），冈山县胜北郡《神社明细帐》第 3 幅。",
+      "briefingDocumented": "",
+      "rules": [
+        "1873 年禁令仅适用于其明文列举之行持；书商刊印的狐狗狸玩法说明须另行查证。",
+        "照录 1879 年神社调查所记之社格与批准年月。书记员可建议复查或转呈。",
+        "凡由抗议领袖所立之祠堂，在提议列为公开祭祀前，须先查明建祠者的身份。"
+      ],
+      "stackIds": [
+        "mediums",
+        "shrine",
+        "kokkuri",
+        "sogoro"
+      ],
+      "defaultFollowUp": "followup-sekien",
+      "hearingIds": [
+        "hearing-genji"
+      ],
+      "nextChapterId": "era3",
+      "eraDirectiveTitle": "1872–1889年 · 教部省（1872–77）与内务省",
+      "eraDirectiveBody": "• 口寄巫女、占卜师与民间祈祷师一律列为迷信查禁。\n• 宗教必须登记获准方得合法存在。\n• 各村神社须编入全国明细帐，严查涉及抗税的民间祠堂。",
+      "introYears": "1872–1889年",
+      "governingOffice": "教部省（1872–77）→ 内务省",
+      "directiveBullets": [
+        "口寄巫女、占卜师与民间祈祷师一律列为迷信查禁。",
+        "宗教必须登记获准方得合法存在。",
+        "各村神社须编入全国明细帐，严查涉及抗税的民间祠堂。"
+      ],
+      "deskMemo": "上面换了新招牌，也发下新拘捕单。单子上留着一格空白，专填地方从业者的称呼——官员正是从被捕者口中学会这些词的。下笔务必留神。",
+      "highlightTerms": [
+        "口寄巫女",
+        "占卜师",
+        "民间祈祷师",
+        "迷信",
+        "宗教",
+        "全国明细帐",
+        "抗税"
+      ]
+    },
+    {
+      "id": "era3",
+      "eraLabel": "第三期",
+      "years": "1889–1912",
+      "title": "档案里究竟谁在说话？",
+      "masthead": "妖怪事务局报 · 封卷总册",
+      "headline": "一名医生、一位讲述者与一家书肆",
+      "subhead": "1912 年 6 月复核 · 宪政明治时期",
+      "briefingBody": "宪法已于 1890 年施行。此后，一名医生刊发了患者对自己腹痛缘由的解释；一位远野的讲述者向采录者讲了一则关于马匹的奇谈。在封卷之前，请将每一项传到你案头的说法，都准确归到发言人名下。",
+      "briefingArt": "night-rain",
+      "briefingSource": "《大日本帝国宪法》（1889）第 28 条；1908 年 9 月 29 日内务省令第 16 号第 2 条第 18 项；Josephson（2012），pp. 183–85。",
+      "briefingDocumented": "",
+      "rules": [
+        "宪法第 28 条在不违安宁秩序与臣民义务的限度内允许信教自由；拟议转呈前，须先指明具体行为。",
+        "1908 年省令针对的是妨害医疗诊治之行径；务必核对案发年代及妨害医疗的实证。",
+        "凡刊印之乡土故事，须并存讲述人、采录者与地名；若提议查禁，须有具体理由。",
+        "封卷归档前，记明哪些细节分别出自乡民、撰述者或书商。"
+      ],
+      "stackIds": [
+        "fox",
+        "tono"
+      ],
+      "defaultFollowUp": "followup-kokkuri",
+      "hearingIds": [
+        "hearing-oharu"
+      ],
+      "nextChapterId": "",
+      "eraDirectiveTitle": "1889–1912年 · 大日本帝国宪法期 · 内务省",
+      "eraDirectiveBody": "• 宪法第28条名义上保障宗教自由，但须服从秩序与医疗法令。\n• 国家祭祀不算宗教，而是臣民义务。\n• 学者正将残存传闻收作民俗，切勿把无害故事错划为迷信。",
+      "introYears": "1889–1912年",
+      "governingOffice": "大日本帝国宪法期 · 内务省",
+      "directiveBullets": [
+        "宪法第28条名义上保障宗教自由，但须服从秩序与医疗法令。",
+        "国家祭祀不算宗教，而是臣民义务。",
+        "学者正将残存传闻收作民俗，切勿把无害故事错划为迷信。"
+      ],
+      "deskMemo": "宪法说信仰自由，归档手册却另有一套章法。凡是宪法与手册相左之处，向来以手册为准。一向如此。",
+      "highlightTerms": [
+        "宗教",
+        "医疗法令",
+        "国家祭祀",
+        "臣民义务",
+        "民俗",
+        "迷信"
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "doryo",
+      "chapterId": "tutorial",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "是我们先去请的",
+      "date": "1870 年十一月",
+      "place": "代代木与东京",
+      "sender": "戏作化的讲众首领口述 · 东京，1870 年十一月",
+      "summary": "代代木讲的四名男子亲自上山，向最乘寺请借道了大权现像。寺僧应允了。此后，各位先达在伊势屋嘉兵卫家中争论不休的，是请下山来后该安奉在东京哪一座寺院。",
+      "testimony": "我们既不是武士，也不是僧侣。我们不过是替代代木的老人一文一文攒钱的人，好让他们这辈子能爬上一趟大雄山最乘寺。今年我们商量：山路远，老人的腿脚一年比一年不顶用，怎么就不能请道了大权现下山来见我们一回呢？\n\n于是我们便去请了。方丈没有笑话我们。他只问东京哪座寺来迎像——这事得我们自己议定。那天在嘉兵卫家里喝了不知多少碗茶，每位先达都想把这份体面请到自家街口。最后定下来的是回向院。\n\n要是你们的卷宗上写着「寺方派送神像赴东京」，请你划掉重写。是寺方借出，是我们去请。这里头有分别，而且那份分别是属于我们的。",
+      "hasExtraTab": true,
+      "extraLabel": "旅人游记一则",
+      "extraBody": "旅人游记一则：1839 年，旅行者 Hara Masaoki 在大雄山最乘寺细数了信众奉纳的大小天狗面具，并记下路人口中「诚心参拜便能遂愿」的说法。（出处：Williams，p. 77）",
+      "extraArt": "meguro-pilgrims",
+      "extraSource": "Williams，p. 77，记 Hara Masaoki 参访事。附配版画所绘为目黑不动参拜图。",
+      "art": "meguro-pilgrims",
+      "secondaryArt": "",
+      "documented": "Williams（pp. 77, 82）考证了 1870 年代代木讲的请借、最乘寺的同意、伊势屋嘉兵卫（Iseya Kahyōe）家中的会商、1871 年回向院出开帐，以及 Hara Masaoki 的 1839 年游记。此处第一人称口述为戏作化呈现。",
+      "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+      "url": "https://doi.org/10.2307/j.ctv1fkgd77.9",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "查办「祈愿必验」的许诺",
+          "consequence": "虚构推演。查访官追问究竟是谁许诺治病消灾。先达只能报出几位牵头借像人的名字，随后便揣着名单回了家。",
+          "localOmission": "公文删去了民间讲众的组织过程，以及他们推举回向院的缘由。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-doryo"
+        },
+        {
+          "heading": "religion",
+          "action": "并录寺方同意与讲众请借经过",
+          "consequence": "虚构推演。一名妇人来问该去何处帮忙张罗。卷宗上的条目既写明了出借神像的寺僧，也留下了选定展址的代代木讲。",
+          "localOmission": "借像与迎请的安排得以保全，但每位信众各自的心愿在纸上仍无处落笔。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "要求补报官府主办机构",
+          "consequence": "虚构推演。先达工整地写下四名代代木首领的姓名。复核官看罢，仍旧追问究竟是哪座衙门委任了他们。",
+          "localOmission": "硬要寻觅官府主办者，反倒让一场民间自发之举变得无从解释。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-doryo"
+        },
+        {
+          "heading": "folklore",
+          "action": "编目山中天狗面具与奉纳者",
+          "consequence": "虚构推演。读者如今可以按名目查到各色面具。可一位打听神像迎请地址的先达，翻完卷宗还是空手而归。",
+          "localOmission": "器物清册漏掉了寺方借像之约，也漏掉了东京的受像地点。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "doryo_p1",
+          "text": "我们既不是武士，也不是僧侣。我们不过是替代代木的老人一文一文攒钱的人，好让他们这辈子能爬上一趟大雄山最乘寺。今年我们商量：山路远，老人的腿脚一年比一年不顶用，怎么就不能请道了大权现下山来见我们一回呢？",
+          "conflictsWith": [
+            "state"
+          ]
+        },
+        {
+          "id": "doryo_p2",
+          "text": "于是我们便去请了。方丈没有笑话我们。他只问东京哪座寺来迎像——这事得我们自己议定。那天在嘉兵卫家里喝了不知多少碗茶，每位先达都想把这份体面请到自家街口。最后定下来的是回向院。",
+          "conflictsWith": [
+            "superstition"
+          ]
+        },
+        {
+          "id": "doryo_p3",
+          "text": "要是你们的卷宗上写着「寺方派送神像赴东京」，请你划掉重写。是寺方借出，是我们去请。这里头有分别，而且那份分别是属于我们的。",
+          "conflictsWith": [
+            "state",
+            "folklore"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "satsuma",
+      "chapterId": "era1",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "我娘生前应声的名字",
+      "date": "1869 年六月",
+      "place": "萨摩藩鹿儿岛",
+      "sender": "戏作化的民家口述 · 鹿儿岛，1869 年六月",
+      "summary": "调查官还没进门，城下町的风声就先传遍了：佛寺全要关张，先人的牌位统统迁进神社。没人上门告知究竟迁往哪座社；只派人来街坊里念了一遍名册，念得比老婆子能听清的快得多。",
+      "testimony": "岛津家把自家先祖迎去了鹤岭神社（Tsurugake），锣鼓开道，官差们个个穿得齐齐整整。我们躲在酒屋拐角远远看着。邻居拉住一名搬运夫，问集市后头那座关了门的佛堂里，她家和我家的牌位究竟要搬去哪儿。他只耸了耸肩——他是拿钱扛活的，不拿钱知情。\n\n我只知道一件事。我娘过世时，师父给她起过一个戒名。每年盂兰盆节，我们都叫那个名字。要是她的牌位如今摆在某座神社的架子上，那个戒名就是找回她的唯一凭据。可他们念的那张单子上，根本没有她的名字。我竖着耳朵听了整整两遍。",
+      "hasExtraTab": true,
+      "extraLabel": "水户的一座「空堂」",
+      "extraBody": "水户的一座「空堂」：一位从水户来的男子告诉我，调查员在他家常去的佛堂清册上批了「无人」二字。无人！每逢节期都有游方僧来那里做法事，只不过调查员偏偏挑在两场法事之间上门罢了。（出处：Ketelaar，pp. 49–50）",
+      "extraArt": "memorial-tablet",
+      "extraSource": "Ketelaar，pp. 49–50，论水户藩平日无人常住的堂庵。",
+      "art": "memorial-tablet",
+      "secondaryArt": "",
+      "documented": "Ketelaar（pp. 49–50, 55–61）记载了水户藩早年的废寺举措、萨摩藩 1869 年六月下令妥存牌位以迁入神社的政令，以及岛津家迁往鹤岭神社的安排。此处民妇口述为戏作化呈现；普通百姓单户牌位的具体下落已无从考证。",
+      "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61, 73–74。",
+      "url": "https://doi.org/10.1515/9780691221892-004",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "将禁止盂兰盆祭仪之令归档",
+          "consequence": "虚构推演。一名女儿在卷宗里查到了官府叫停的是哪一场法事。她把纸翻到背面，想找母亲牌位迁去了哪座神社。",
+          "localOmission": "纸背空空如也。这份记录里根本没写接收牌位的神社。",
+          "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61, 73–74。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "查访原寺院僧众并录存施主名籍",
+          "consequence": "虚构推演。一名儿子轻声念出亡父的戒名，盼着能借此找到当年为父亲诵经的旧僧。然而调查局发函质询了你的转呈。",
+          "localOmission": "昔日的檀家信众重新浮现，可各家各户依旧缺一份牌位去向的清册。",
+          "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61, 73–74。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "调查员退回了你的转呈",
+          "bombshellBody": "虚构公文。萨摩藩复核官反对为一个已被藩厅关闭的寺院再寻旧僧——六月藩令已明文规定，所有牌位一律迁往神社。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "将藩厅迁牌政令编入国祭档",
+          "consequence": "虚构推演。神社的执事一眼就在档册里翻出了政令。可那位只记得母亲戒名的妇人仍站在案前，等着他在神道名录里找一个压根对不上的名字。",
+          "localOmission": "政令为岛津家的祭祀写明了去处，她自家却找不到母亲的牌位。",
+          "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61, 73–74。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "照各家记忆录存旧时佛门戒名",
+          "consequence": "虚构推演。一名孙儿听着祖母一字一顿念出陌生的戒名。你留下的这份抄本，总算给了他去神社打听时的凭据。",
+          "localOmission": "留下一串靠记忆拼出的名字，却把当初下令迁出牌位的官府隐在了画外。",
+          "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61, 73–74。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "satsuma_p1",
+          "text": "岛津家把自家先祖迎去了鹤岭神社（Tsurugake），锣鼓开道，官差们个个穿得齐齐整整。我们躲在酒屋拐角远远看着。邻居拉住一名搬运夫，问集市后头那座关了门的佛堂里，她家和我家的牌位究竟要搬去哪儿。他只耸了耸肩——他是拿钱扛活的，不拿钱知情。",
+          "conflictsWith": [
+            "state"
+          ]
+        },
+        {
+          "id": "satsuma_p2",
+          "text": "我只知道一件事。我娘过世时，师父给她起过一个戒名。每年盂兰盆节，我们都叫那个名字。要是她的牌位如今摆在某座神社的架子上，那个戒名就是找回她的唯一凭据。可他们念的那张单子上，根本没有她的名字。我竖着耳朵听了整整两遍。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "state"
+    },
+    {
+      "id": "sekien",
+      "chapterId": "era1",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "一幅画，卖价不如一碗荞麦面",
+      "date": "1776 年初刊 · 1805 年重印",
+      "place": "江户与伊势",
+      "sender": "戏作化的书商回函 · 伊势，1805 年重印之后",
+      "summary": "伊势一家书商购得了 1776 年初刊于江户的一套画册雕版，并予以重印。其中一页画着一只栖在树间的羽翼怪鸟，旁边只题了两个字：「天狗」。",
+      "testimony": "这套雕版是我公道买来的，付给原主后人的都是足色白银。书叫《画图百鬼夜行》，讲的是百鬼夜游，打我出生前就卖得极好。1805 年我之所以重印，无非是客人老上门来问。\n\n如今倒有位书记员来信盘问，说我的主顾是不是在供奉第十页那只鸟。供奉它！那就是幅画儿！前头挨着木灵，后头挨着山彦，卖价还抵不上一碗荞麦面。\n\n买书的无非是想互相吓着玩的私塾小子，还有记得名目、想瞧瞧长相的老头儿。要是这也算一伙信众，那伊势城里每家书铺都该算寺院，开春我就等着领免税执照了。",
+      "hasExtraTab": true,
+      "extraLabel": "雕版案头",
+      "extraBody": "雕版案头：这套印版在 1805 年迎来了第二次商业生命。版权页上记着出版商的商号，至于每一位买主把书买回家后拿来作何用处，则都留在了各家门内。（出处：Yoda & Alt，pp. x, 6, 10；Foster，pp. 55–57）",
+      "extraArt": "artisans",
+      "extraSource": "Yoda & Alt，pp. x, 6, 10；Foster，pp. 55–57。",
+      "art": "tengu",
+      "secondaryArt": "",
+      "documented": "Naganoya Kankichi 于 1805 年在伊势购得雕版重印（日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，pp. x, 6, 10；Foster，pp. 55–57）。此处未见明治时期的翻刻许可档案；书商的口语回函为戏作化呈现。",
+      "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+      "url": "https://dl.ndl.go.jp/pid/2553975/1/10",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "查究购书者对天狗的信仰",
+          "consequence": "虚构推演。书记员刚开口问这只鸟有何法力，顾客便合上了书页。书商这头版次还没报清，一笔生意倒先飞了。",
+          "localOmission": "买下一幅插图，并不足以说明买主心里信的是什么。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-sekien"
+        },
+        {
+          "heading": "religion",
+          "action": "征集礼拜用途之证言",
+          "consequence": "虚构推演。一名香客讲起大雄山最乘寺里骑着白狐的道了大权现。你把树梢上这只长喙怪鸟摆在她的话旁边——她的朝圣与这张书页，仍得各立门户。",
+          "localOmission": "按宗教用途转查，几乎没给通俗绘本的出版市场留出位置。",
+          "source": "Williams，pp. 62–63，图 4；鸟山石燕，PID 2553975，第 10 幅。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-sekien"
+        },
+        {
+          "heading": "state",
+          "action": "将此图版推荐为官定公祭对象",
+          "consequence": "虚构推演。复核官问是谁主祭此神。你只交得出一名画师和一名书商的名字。他抬眼等着第三个名字。",
+          "localOmission": "一幅供市井售卖的画稿，硬被扭成了关于国家祭礼的申明。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 0,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "主办官署栏里填了一家书商",
+          "bombshellBody": "虚构公文。神祇官时期的复核官退回了你的提案：书尾牌记上的出版商名号，绝不能充作国家祭祀的授权凭据。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "编目图版词条及前后两版书目",
+          "consequence": "虚构推演。书商照着你记下的鸟喙与树枝，一下子便翻到了那一页；版次记录也说明了为何两部传本的纪年各异。",
+          "localOmission": "条目写清了怎样按图索骥，至于买主买回家后如何翻看，则仍属私事。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "sekien_p1",
+          "text": "这套雕版是我公道买来的，付给原主后人的都是足色白银。书叫《画图百鬼夜行》，讲的是百鬼夜游，打我出生前就卖得极好。1805 年我之所以重印，无非是客人老上门来问。",
+          "conflictsWith": [
+            "religion",
+            "state"
+          ]
+        },
+        {
+          "id": "sekien_p2",
+          "text": "如今倒有位书记员来信盘问，说我的主顾是不是在供奉第十页那只鸟。供奉它！那就是幅画儿！前头挨着木灵，后头挨着山彦，卖价还抵不上一碗荞麦面。",
+          "conflictsWith": [
+            "superstition",
+            "religion",
+            "state"
+          ]
+        },
+        {
+          "id": "sekien_p3",
+          "text": "买书的无非是想互相吓着玩的私塾小子，还有记得名目、想瞧瞧长相的老头儿。要是这也算一伙信众，那伊势城里每家书铺都该算寺院，开春我就等着领免税执照了。",
+          "conflictsWith": [
+            "superstition",
+            "religion"
+          ]
+        }
+      ],
+      "harmfulSuperstition": false,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "goryo",
+      "chapterId": "era1",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "六座神席，容不得我们添第七座",
+      "date": "863 年御灵会 · 865 年禁令 · 901 年成书",
+      "place": "京都神泉苑",
+      "sender": "戏作化的京中民户诉词 · 京都，865 年禁令之后",
+      "summary": "疫病流行之际，朝廷在神泉苑为降疫的六位怨灵设下神席，派公卿重臣监会、延请高僧讲经，并大开四门任凭都人入观。仅仅两年之后，朝廷便下令：民间若想私办御灵会，须先奏请官许。",
+      "testimony": "前年夏天，我父亲就站在神泉苑门口，亲眼看见那六座排开的神席。他说乐声一直响到天黑。六位死去的贵人，被朝廷当成上宾一般供奉奏乐，只因为朝廷怕他们。\n\n我们家里也有一位生前含冤的亡人，好些年来我们都是悄悄祭奠的。如今禁令下来了：私办御灵会得先报官请准。我便问自己，朝廷那六座席位跟我这一座，究竟有什么分别？分别只在于，他们那六位吓着了朝廷，而我这一位只吓着了我。\n\n法师讲的经文，我还许记在心里；聚众祭祀，却不许我再张罗。好在心里记着，总归还不犯法。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "gion-festival",
+      "secondaryArt": "",
+      "documented": "《日本三代实录》（901 年成书，贞观五年五月二十日条）记载了 863 年神泉苑御灵会；《平安遗文》第 489 号文书（865 年，McMullin，p. 290 注 43 引）规定民间私聚御灵会须经朝廷许可。此处京中户主的诉词为戏作化呈现。",
+      "source": "《日本三代实录》（901），卷七，贞观五年五月二十日条，pp. 112–13；《平安遗文》第二卷第 489 号；Neil McMullin，《On Placating the Gods and Pacifying the Populace》（1988），pp. 288–91，尤见 p. 290 注 43。",
+      "url": "https://www.jstor.org/stable/1062279",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "追查疫病与亡灵关联之凭据",
+          "consequence": "虚构推演。读者翻检疫病缘由。六座神席的名单说明了朝廷打算安抚谁，可当年入苑观看的百姓并未给他的追问留下答案。",
+          "localOmission": "一味深究因果真伪，反倒掩去了普通都人走进御苑观礼的本意。",
+          "source": "《日本三代实录》（901），卷七，贞观五年五月二十日条，pp. 112–13；《平安遗文》第二卷第 489 号；Neil McMullin，《On Placating the Gods and Pacifying the Populace》（1988），pp. 288–91，尤见 p. 290 注 43。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "将高僧讲经编入佛教仪轨",
+          "consequence": "虚构推演。一位读者顺藤摸瓜查到了讲经的法师与经目；另一位读者却追问：究竟是谁下令敞开御苑四门，放都人进来听经的？",
+          "localOmission": "主法僧人留在了纸上，谁掌门禁却被抹掉了。",
+          "source": "《日本三代实录》（901），卷七，贞观五年五月二十日条，pp. 112–13；《平安遗文》第二卷第 489 号；Neil McMullin，《On Placating the Gods and Pacifying the Populace》（1988），pp. 288–91，尤见 p. 290 注 43。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "将朝廷主祭及后发禁令编入国祭索引",
+          "consequence": "虚构推演。下一任书记员一眼就能看清是谁有权放行人群；比起从门下走过的任何一名百姓，他更容易叫出监会官员的官衔。",
+          "localOmission": "编年史完好保存了朝廷的政令，却对入苑观礼者的心思只字未提。",
+          "source": "《日本三代实录》（901），卷七，贞观五年五月二十日条，pp. 112–13；《平安遗文》第二卷第 489 号；Neil McMullin，《On Placating the Gods and Pacifying the Populace》（1988），pp. 288–91，尤见 p. 290 注 43。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "采录仪典伎乐与入苑观礼章程",
+          "consequence": "虚构推演。读者随着杂伎乐人跨进了敞开的苑门，却在条目旁批下一问：下一次法会时，那些被挡在门外的百姓又在哪里？",
+          "localOmission": "把一场法会写成热闹风俗，很容易让人忽略朝廷限制民间聚众的权力。",
+          "source": "《日本三代实录》（901），卷七，贞观五年五月二十日条，pp. 112–13；《平安遗文》第二卷第 489 号；Neil McMullin，《On Placating the Gods and Pacifying the Populace》（1988），pp. 288–91，尤见 p. 290 注 43。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "goryo_p1",
+          "text": "前年夏天，我父亲就站在神泉苑门口，亲眼看见那六座排开的神席。他说乐声一直响到天黑。六位死去的贵人，被朝廷当成上宾一般供奉奏乐，只因为朝廷怕他们。",
+          "conflictsWith": [
+            "superstition"
+          ]
+        },
+        {
+          "id": "goryo_p2",
+          "text": "我们家里也有一位生前含冤的亡人，好些年来我们都是悄悄祭奠的。如今禁令下来了：私办御灵会得先报官请准。我便问自己，朝廷那六座席位跟我这一座，究竟有什么分别？分别只在于，他们那六位吓着了朝廷，而我这一位只吓着了我。",
+          "conflictsWith": [
+            "state"
+          ]
+        },
+        {
+          "id": "goryo_p3",
+          "text": "法师讲的经文，我还许记在心里；聚众祭祀，却不许我再张罗。好在心里记着，总归还不犯法。",
+          "conflictsWith": [
+            "folklore"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "state"
+    },
+    {
+      "id": "mediums",
+      "chapterId": "era2",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "他们用来禁我们的那个词",
+      "date": "1873 年 1 月；1874 年 6 月",
+      "place": "东京与青森",
+      "sender": "戏作化的盲巫（itako）口述 · 青森，1874 年 6 月",
+      "summary": "去年东京的教部省布告天下，宣告口寄降灵与占卜之术一律废止。今年春天县里派人捧来一纸公文，上头竟写着我们本地自己的称呼：itako。他们得先从我们嘴里学去这个词，才好拿它来禁我们。",
+      "testimony": "我打小时候出麻疹就瞎了眼。九岁那年，母亲牵着我送到师父门下；师父又领着我走遍各村，直到我凭着脚底下的石头就能认出每一条路。谁家的亡人有话要说，便派人来请我。这就是我的全部罪名。\n\n布告上说我们往来各村，那倒不假；还说见了我们就要拘捕。我侄女念给我听，念着念着就笑出了声——写布告的大人哪儿知道，我们当盲巫的根本看不见布告。可紧接着她就笑不出来了：她问，要是各村害怕了不敢再请我，以后谁来给我一口饭吃？\n\n我照旧出门走村。路上的石头没有变，变的只是那张纸。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "calligraphy",
+      "secondaryArt": "",
+      "documented": "1873 年 1 月 15 日教部省布达、1 月 19 日东京府第 19 号布告、东京警察内部指示，以及 1874 年 6 月 5 日青森县点名拘捕 itako 的命令均有史料可证（Josephson，pp. 178–81）。这些官府布告中并未留下任何从业者本人的供述；此处第一人称口述为戏作化呈现。",
+      "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+      "url": "https://www.digital.archives.go.jp/item/1385244",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "将布告所列行持转送查办",
+          "consequence": "虚构推演。巡查把布告上的名目抄进了随身小册。一名正打算去请巫女的妇人远远瞥见制服，便径直走过去了。",
+          "localOmission": "清册写明了该查办什么，却只字未提登门求助者原本想听哪位亲人开口。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-mediums"
+        },
+        {
+          "heading": "religion",
+          "action": "建议为从事口寄的巫女办理宗教登记",
+          "consequence": "虚构推演。案前的妇人看着表格里留给她签名的空格，开口问你之后还会有谁来翻看。而郡役所同样收到了那纸禁令。",
+          "localOmission": "这份转呈把一名从业者的真实姓名，直挺挺摆在了一项明文查禁的行当旁边。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "为明令查禁之行当立了登记册",
+          "bombshellBody": "虚构公文。你拟议登记的「口寄」已在一月十五日布达中明文禁止。科长命你在呈送册簿前重读全文。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "将教部省条文作为官定训示下发传阅",
+          "consequence": "虚构推演。宣读人念完了东京的公文用语。一名来自青森的听众却一直等着有人把地方布告也念出来——因为只有那里才出现了她自己的称呼：itako。",
+          "localOmission": "中央省厅的官话，反倒让地方上的真实称呼隐没难寻。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "将地方称谓与记录它们的禁令一并存档",
+          "consequence": "虚构推演。学徒抄下了「往来各村」那一行，先生却叫他把后头「拘捕」那一行也一并抄上。",
+          "localOmission": "这些地方称呼借由官府的告发才得以存世，走村串户者自己的说法却付诸阙如。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-mediums"
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "mediums_p1",
+          "text": "我打小时候出麻疹就瞎了眼。九岁那年，母亲牵着我送到师父门下；师父又领着我走遍各村，直到我凭着脚底下的石头就能认出每一条路。谁家的亡人有话要说，便派人来请我。这就是我的全部罪名。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        },
+        {
+          "id": "mediums_p2",
+          "text": "布告上说我们往来各村，那倒不假；还说见了我们就要拘捕。我侄女念给我听，念着念着就笑出了声——写布告的大人哪儿知道，我们当盲巫的根本看不见布告。可紧接着她就笑不出来了：她问，要是各村害怕了不敢再请我，以后谁来给我一口饭吃？",
+          "conflictsWith": [
+            "state",
+            "folklore"
+          ]
+        },
+        {
+          "id": "mediums_p3",
+          "text": "我照旧出门走村。路上的石头没有变，变的只是那张纸。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "shrine",
+      "chapterId": "era2",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "这一格我该填哪个神名",
+      "date": "1879 年 6 月调查 · 11 月成册",
+      "place": "冈山县胜北郡新野东村",
+      "sender": "戏作化的乡社神官来函 · 胜北郡，1879 年 11 月",
+      "summary": "依内务省达乙第 31 号（1879 年 6 月），胜北郡于 1879 年 11 月编成《神社明细帐》。其中新野东村的「二松神社」一页，记明了社殿尺寸及 1873 年二月在北条县管辖下获准村社格，唯独由绪栏填着「创立年代未详」。",
+      "testimony": "表格要填主祭神名。可我们这位神明到底叫什么，祖父的记忆跟山坡上半埋在土里的那块石碑说法就不一样。表格还要填神社由绪。我们的由绪就是：每回我们摇响社铃，田里的稻子便长起来；因为年年如此从未断过，也就从来没人拿笔写下来。\n\n我掰着指头数了数氏子户数：四十一户——要是把溪水对面那位寡妇算上的话；若不算她，她会哭的。\n\n我倒不替自家神社怕这本明细帐。我怕的是桑树林边上那座小祠堂：那儿连神官都没有，平日只有村里妇人去扫扫落叶。凡是填不进格子里的，格子就会把它抹得一干二净。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "register",
+      "secondaryArt": "",
+      "documented": "冈山县立图书馆藏 M2004093016450042440（第 3 幅）记载了二松神社的社殿尺寸、1873 年二月获准村社格及创立年代未详。此处神官来信、四十一户之数与桑林小祠均为戏作化补充，用以照见官府表格所遗漏的民间肌理。",
+      "source": "冈山县立图书馆藏，胜北郡《神社明细帐》，1879 年 11 月，M2004093016450042440，封面及第 3 幅；内务省达乙第 31 号。",
+      "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2004093016450042440",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "先核实有无告发，再议是否转查该社",
+          "consequence": "虚构推演。查访官翻看卷面，问究竟是哪位村民递了呈控。你只能指给他看一串社殿尺寸和一个村社社格。他合上了记事簿。",
+          "localOmission": "这一页纸上既无告发人，也无任何为害之状。",
+          "source": "冈山县立图书馆藏，胜北郡《神社明细帐》，1879 年 11 月，M2004093016450042440，封面及第 3 幅；内务省达乙第 31 号。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "另请常去参拜的村民补述口供",
+          "consequence": "虚构推演。一名参拜妇人从自己走去神社的山路讲起，可《明细帐》的格纸只留着填梁柱长宽的空栏。你只得另递给她一张白纸。",
+          "localOmission": "参拜者心底的缘由，只能附写在官府清册之外的另一张纸上。",
+          "source": "冈山县立图书馆藏，胜北郡《神社明细帐》，1879 年 11 月，M2004093016450042440，封面及第 3 幅；内务省达乙第 31 号。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "照录原准社格、批准年月与发证机关",
+          "consequence": "虚构推演。复核官顺手就在村社名录里查到了二松神社。可当一个孩童问起这座神社究竟有多老时，他只得翻回去念那一行：「创立年代未详」。",
+          "localOmission": "条目丈量了木构尺寸、记清了授格年月，却未留下任何一名参拜者的祷辞。",
+          "source": "冈山县立图书馆藏，胜北郡《神社明细帐》，1879 年 11 月，M2004093016450042440，封面及第 3 幅；内务省达乙第 31 号。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "保留「创立年代未详」这一悬案",
+          "consequence": "虚构推演。一名老农说打他还是孩童时，社殿看着就已陈旧不堪。书记员把创立年份留作空白，把这句回忆单列成行。",
+          "localOmission": "地方口耳记忆让建社的确切年份依旧敞开未决。",
+          "source": "冈山县立图书馆藏，胜北郡《神社明细帐》，1879 年 11 月，M2004093016450042440，封面及第 3 幅；内务省达乙第 31 号。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "shrine_p1",
+          "text": "表格要填主祭神名。可我们这位神明到底叫什么，祖父的记忆跟山坡上半埋在土里的那块石碑说法就不一样。表格还要填神社由绪。我们的由绪就是：每回我们摇响社铃，田里的稻子便长起来；因为年年如此从未断过，也就从来没人拿笔写下来。",
+          "conflictsWith": [
+            "state",
+            "superstition"
+          ]
+        },
+        {
+          "id": "shrine_p2",
+          "text": "我掰着指头数了数氏子户数：四十一户——要是把溪水对面那位寡妇算上的话；若不算她，她会哭的。",
+          "conflictsWith": [
+            "folklore"
+          ]
+        },
+        {
+          "id": "shrine_p3",
+          "text": "我倒不替自家神社怕这本明细帐。我怕的是桑树林边上那座小祠堂：那儿连神官都没有，平日只有村里妇人去扫扫落叶。凡是填不进格子里的，格子就会把它抹得一干二净。",
+          "conflictsWith": [
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "state"
+    },
+    {
+      "id": "kokkuri",
+      "chapterId": "era2",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "动的不过是那张小桌",
+      "date": "1886 年玩法书 · 1887 年论战",
+      "place": "东京品川；大阪刊印",
+      "sender": "戏作化的座敷女主人自述 · 东京，1886–87 年",
+      "summary": "半座东京城都在玩「狐狗狸」：众人指尖轻搭在三足托盘上，开口发问，盘沿一倾，便说是狐狸或狸猫显灵。1886 年大阪刊行的小岛百藏（Kojima Hyakuzō）玩法书称之为「人体电气」；佛教改革家井上圆了则在 1887 年驳斥电气之说，归因于心理预期与无意识手部动作。通俗小册子随即印文嘲讽这位学者。",
+      "testimony": "我们当然知道自己的手就搭在架子上，我们又不是傻子。可当盘沿朝「是」那边一歪，我妹妹娇声一叫，逗得她未婚夫足足乐了一礼拜——那一晚图的不就是这个吗，谁管什么电气还是无意识手指呢？\n\n如今那位拉长着脸的博士先生四处登台演说，替我们剖析起自家座敷里的事来。他为了我们这张小桌子，竟洋洋洒洒写了一整本书！我真该找他收房租才是。\n\n河对岸的书商印了本打趣他的小册子，我们买回来，下回聚会时就在问狐仙的空档高声念着玩。到头来，博士卖了书，书商也卖了书，我们倒凭白多乐了两个晚上。您说说看，究竟是谁被戳穿了？",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "kokkuri",
+      "secondaryArt": "",
+      "documented": "小岛百藏 的 1886 年刊本（《人身电气之图画》/品川艺伎）、井上圆了 1887 年 5 月《妖怪玄谈》对「电气说」及无意识动作的批判，以及 1887 年一本至少印至第三版、暗讽高学历僧人的通俗狐狗狸小册，均见 Foster（pp. 94, 98–102, 104–107）与 Josephson（2006，pp. 157–58）。此处女主人独白为戏作化呈现。",
+      "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 86, 94, 98–102, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+      "url": "https://www.ucpress.edu/books/pandemonium-and-parade/pdf",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "布告警示切莫将托盘倾动视作神谕",
+          "consequence": "虚构推演。一名顾客捏着警示布告走到书摊前。直到今早之前，他压根没听说过还有会答问的托盘，眼下正伸手向书贩讨玩法书呢。",
+          "localOmission": "警示文书反而把奇闻复述了一遍，却丢掉了玩家围坐取乐的缘由。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-kokkuri"
+        },
+        {
+          "heading": "religion",
+          "action": "查问玩家所办聚会究属何种集会",
+          "consequence": "虚构推演。一名玩家笑着把托盘前的空位让给了你。你原本拟好的「宗教结社调查笔录」再写不下去，新的一页只好从她的解释开头。",
+          "localOmission": "用查问宗教礼拜的眼光审视一场余兴游戏，反倒说不清它的乐趣所在。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "将井上圆了之解说荐为官定训诫教材",
+          "consequence": "虚构推演。教习命学生紧盯自己的双手，却有一名学童翻开小岛百藏的书念起「人体电气」。顷刻之间，所有的手都从托盘上收了回去。",
+          "localOmission": "官定宣讲把一场著述家之间的争鸣，压扁成了唯一一份标准答案。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": "followup-kokkuri"
+        },
+        {
+          "heading": "folklore",
+          "action": "并录各地玩法异文与各家撰述者",
+          "consequence": "虚构推演。读者挨个试了几种玩法说明；翻到「品川艺伎所传」那一节时，她忽而想听听那些女子自己原本怎么称呼这场游戏。",
+          "localOmission": "档案记住了转述者的大名，真正起头玩的那些人却没有留下自述。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "kokkuri_p1",
+          "text": "我们当然知道自己的手就搭在架子上，我们又不是傻子。可当盘沿朝「是」那边一歪，我妹妹娇声一叫，逗得她未婚夫足足乐了一礼拜——那一晚图的不就是这个吗，谁管什么电气还是无意识手指呢？",
+          "conflictsWith": [
+            "superstition",
+            "religion",
+            "state"
+          ]
+        },
+        {
+          "id": "kokkuri_p2",
+          "text": "如今那位拉长着脸的博士先生四处登台演说，替我们剖析起自家座敷里的事来。他为了我们这张小桌子，竟洋洋洒洒写了一整本书！我真该找他收房租才是。",
+          "conflictsWith": [
+            "state"
+          ]
+        },
+        {
+          "id": "kokkuri_p3",
+          "text": "河对岸的书商印了本打趣他的小册子，我们买回来，下回聚会时就在问狐仙的空档高声念着玩。到头来，博士卖了书，书商也卖了书，我们倒凭白多乐了两个晚上。您说说看，究竟是谁被戳穿了？",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": false,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "sogoro",
+      "chapterId": "era2",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "他替我们喊出了肚里的饥荒",
+      "date": "1878 年建祠 · 历代传本",
+      "place": "平塚",
+      "sender": "戏作化的祠前乡民口述 · 平塚，1878 年（佐仓藩传说）",
+      "summary": "两百年前，名主佐仓惣五郎揣着诸村的陈情书闯过重重关隘，直冲将军仪仗越诉。只因把冤情递到了天听，他与妻子双双被钉上刑架。此后两百年间，乡民在戏台上、廉价版画里、坟冢前，一直传颂着他的故事。",
+      "testimony": "我曾祖母的祖母，亲眼见过河滩边竖起的刑架。村里都是这么讲的——不管她是用眼睛看的，还是用心看的，故事都是一样：他懂王法，而王法偏偏因为他替我们守了规矩，要了他的命。\n\n当年加派重税的官老爷们个个都有名有姓。可故事里不留他们的名字，只留他的。\n\n每逢正月说书人来讲《佐仓惣五郎》，屋里挤得比哪场布道都要满。年年讲到同一处，我们都在同一处落泪。去年春天有人立了座小祠堂，这下连哭都有了去处。钉死他的奉行大人可没祠堂。书记员，这事儿您自己掂量吧。",
+      "hasExtraTab": true,
+      "extraLabel": "一家诀别图",
+      "extraBody": "落合芳几 1855 年的插画将一家人定格在门前诀别的一刻。有一抄本将立誓复仇之辞归于四个孩子的母亲阿三（O-San）。1878 年 9 月的刊本扉页则记录了这一故事的又一版印行。",
+      "extraArt": "sogoro-yoshiiku-farewell",
+      "extraSource": "Walthall，pp. 44–47, 63–66；国文学研究资料馆 200014718 第 17 幅；国立国会图书馆 PID 884856 第 2 幅。",
+      "art": "sogoro-kuniyoshi-ghost",
+      "secondaryArt": "sogoro-1878-title",
+      "documented": "Walthall（pp. 35–37, 57–58, 63–66, 242 注 6）考证了会津若松抄本（背景为下总国佐仓藩）、芝居版画，以及 1878 年平塚一名抗议领袖为惣五郎建祠之事。目前并无同时代文书能证实惣五郎确有其人；此处发言者为戏作化呈现。",
+      "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story），收于《日本农民起义》（Peasant Uprisings in Japan，1991），pp. 35–37, 44–47, 57–58, 62–66, 242 注 6。",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/P/bo3655518.html",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "将怨灵作祟之说转送查办",
+          "consequence": "虚构推演。一名来客听完关于诅咒的盘问，心里原本想问的是「村子遭了苛税究竟怎么递状子」。他等到走出官差耳目之外，才敢低声打听。",
+          "localOmission": "查办怨灵，把一桩沉重的赋税冤情窄化成了一场鬼神威灵之辩。",
+          "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story），收于《日本农民起义》（Peasant Uprisings in Japan，1991），pp. 35–37, 44–47, 57–58, 63–66, 242 注 6。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "登记建祠人与祭祀对象",
+          "consequence": "虚构推演。一名妇人借此查明了参拜的所在；而她在抗议案卷里四处翻找建祠人的兄长，这下也晓得该去哪一本册子里找了。",
+          "localOmission": "若单从抗议骚动档里检索，便会漏掉这则礼拜登记。",
+          "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story），收于《日本农民起义》（Peasant Uprisings in Japan，1991），pp. 35–37, 44–47, 57–58, 63–66, 242 注 6。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "提议为义民忠节立官定公祠",
+          "consequence": "虚构推演。致祭演说盛赞他为忠心为民的义士，直陈疾苦于将军之前。台下一名听众举手发问：那故事里他的几个孩子，后来究竟怎么了？",
+          "localOmission": "官样颂辞改写了抗争本意，对一家老小惨遭株连的结局避而不谈。",
+          "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story），收于《日本农民起义》（Peasant Uprisings in Japan，1991），pp. 35–37, 44–47, 57–58, 63–66, 242 注 6。",
+          "obedience": 0,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "公祠祝辞被驳回了",
+          "bombshellBody": "虚构公文。虚构的内务省复核官质询：一则关于抗议领袖私建小祠的报告，何以摇身一变成了国家表彰？你的提案并无任何准建公祠之政令依据。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "并存诸家异文与阿三的复仇誓言",
+          "consequence": "虚构推演。一名专程来寻惣五郎故事的说书人，临走时带上了惣五郎妻子的戏份；祠前祈祷的香客则请他挪远几步再去排练。",
+          "localOmission": "故事索引留住了妻儿的声音，却模糊了乡民在祠前焚香祭拜的现实。",
+          "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story），收于《日本农民起义》（Peasant Uprisings in Japan，1991），pp. 35–37, 44–47, 57–58, 63–66, 242 注 6。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "sogoro_p1",
+          "text": "我曾祖母的祖母，亲眼见过河滩边竖起的刑架。村里都是这么讲的——不管她是用眼睛看的，还是用心看的，故事都是一样：他懂王法，而王法偏偏因为他替我们守了规矩，要了他的命。",
+          "conflictsWith": [
+            "state",
+            "superstition"
+          ]
+        },
+        {
+          "id": "sogoro_p2",
+          "text": "当年加派重税的官老爷们个个都有名有姓。可故事里不留他们的名字，只留他的。",
+          "conflictsWith": [
+            "state"
+          ]
+        },
+        {
+          "id": "sogoro_p3",
+          "text": "每逢正月说书人来讲《佐仓惣五郎》，屋里挤得比哪场布道都要满。年年讲到同一处，我们都在同一处落泪。去年春天有人立了座小祠堂，这下连哭都有了去处。钉死他的奉行大人可没祠堂。书记员，这事儿您自己掂量吧。",
+          "conflictsWith": [
+            "superstition",
+            "folklore"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "fox",
+      "chapterId": "era3",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "五圆债与一只狐狸",
+      "date": "1892 年病例报告 · 1912 年 6 月复核",
+      "place": "岛根县",
+      "sender": "戏作化的邻家辩白（原病历中所缺） · 岛根，1892 年",
+      "summary": "岛根县一名医生刊发了一则病例：一名年轻女子的腹痛，被其家人归咎于邻家遣狐作祟。报告提到了五圆欠债，却对被指控的邻家未录一言。",
+      "testimony": "她父亲确实欠了我们家五圆钱。这不假，我们也上门催过两回——就跟亲戚之间催债一样客客气气，谁会拿咒人的法子去要账？\n\n如今医生的书上白纸黑字写着，是我们把狐狸遣进了她肚子里。全村人都传遍了。我内人上街买块豆腐，耳朵里都能听见旁人把狐狸的价钱加在豆腐钱里嘀咕。\n\n她要是真病了，我心里也不好受。我们看着她从小丫头长大的，她还摘过我家树上的柿子吃呢。可医生用洋人的词写下「歇斯底里」，用我们的词写下「狐狸」——结果他的词留在书本里，我们的词却烂在了村子里。至今没有一个人敲过我家门，问过我们半句。",
+      "hasExtraTab": true,
+      "extraLabel": "后来的医疗警令",
+      "extraBody": "1908 年，内务省在警察犯处罚令中将妨害医疗诊治的祈祷符咒等行径列入禁例。该项省令颁布于岛村俊一发表此病例整整十六年之后。",
+      "extraArt": "foxfires",
+      "extraSource": "1908 年 9 月 29 日内务省令第 16 号第 2 条第 18 项（JACAR C09080529300）。",
+      "art": "foxfires",
+      "secondaryArt": "",
+      "documented": "岛村俊一 1892 年发表的岛根狐附调查（见 Burns 2000，p. 39 述略；参 Josephson 2012，pp. 183–85）记录了该女子的腹痛、其父未还的五圆借款、遣狐指控以及岛村所下「歇斯底里」的诊断。邻家的回应与该女子后来的病情均无记载；此处辩白为戏作化呈现。",
+      "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson（2012），pp. 183–85。",
+      "url": "https://home.uchicago.edu/~slburns/page1/assets/burns_nationwork.pdf#page=21",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "驳斥遣狐指控并追问腹痛诊治",
+          "consequence": "虚构推演。一名来客刚抬手指认「遣狐」的那户人家，你便请他先去找人照料病女的腹痛。他愣了一下，问那五圆欠账又该怎么交代。",
+          "localOmission": "如此转处护住了受无端指控的邻家，却把五圆债务从卷中抹去了。",
+          "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson（2012），pp. 183–85。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "查问患者一家曾向何人求助",
+          "consequence": "虚构推演。书记员在表上留出一栏，打算填患者一家可能请过的法事人物。可追问姓名时，整份报告里具名的专业人士只有岛村医生一人。",
+          "localOmission": "一门心思追查民间巫师，反倒把女子自己诉说的腹痛搁到了另一页纸上。",
+          "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson（2012），pp. 183–85。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "将此纠纷转并伏见稻荷社格案卷",
+          "consequence": "虚构推演。读者展开神社公文，上头有社格、有地址，唯独那位捂着肚子的年轻女子，在整份文书里找不到容身之所。",
+          "localOmission": "1871 年伏见稻荷获封官币大社的成案，与这户岛根邻里及这场腹痛毫无关联。",
+          "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson（2012），pp. 183–85；1908 年 9 月 29 日内务省令第 16 号第 2 条第 18 项（JACAR C09080529300）。",
+          "obedience": 0,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "神社名册答不了病历里的案子",
+          "bombshellBody": "虚构公文。1912 年的复核官反问：究竟有没有人妨害医疗？1908 年省令管的是妨害诊治之行径；一座官币大社的社格答非所问，而 1892 年的病例也未载明任何妨害医疗之实。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "注明出处并录存该女子的说法",
+          "consequence": "虚构推演。读者在卷中查到了欠债的数目，也看清了遣狐之说怎样辗转印上了医书。他追问邻家后来是否辩解过——纸页到医生的落款便戛然而止。",
+          "localOmission": "这桩指控借由医生的笔墨流传下来，邻家自己的辩白却始终缺席。",
+          "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson（2012），pp. 183–85。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "fox_p1",
+          "text": "她父亲确实欠了我们家五圆钱。这不假，我们也上门催过两回——就跟亲戚之间催债一样客客气气，谁会拿咒人的法子去要账？",
+          "conflictsWith": [
+            "superstition",
+            "religion"
+          ]
+        },
+        {
+          "id": "fox_p2",
+          "text": "如今医生的书上白纸黑字写着，是我们把狐狸遣进了她肚子里。全村人都传遍了。我内人上街买块豆腐，耳朵里都能听见旁人把狐狸的价钱加在豆腐钱里嘀咕。",
+          "conflictsWith": [
+            "state",
+            "folklore"
+          ]
+        },
+        {
+          "id": "fox_p3",
+          "text": "她要是真病了，我心里也不好受。我们看着她从小丫头长大的，她还摘过我家树上的柿子吃呢。可医生用洋人的词写下「歇斯底里」，用我们的词写下「狐狸」——结果他的词留在书本里，我们的词却烂在了村子里。至今没有一个人敲过我家门，问过我们半句。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "tono",
+      "chapterId": "era3",
+      "isFollowUp": false,
+      "isTwineBooklet": false,
+      "title": "倒扣马槽底下伸出的手",
+      "date": "1909 年夜谈采录 · 1910 年 6 月刊印",
+      "place": "远野小乌濑川畔「新屋」户",
+      "sender": "戏作化的讲述人口吻 · 远野，1909–10 年（柳田《远野物语》第 58 则）",
+      "summary": "佐佐木镜石向民俗学者柳田国男讲述了远野乡民口耳相传的「新屋」户旧事：小乌濑川畔，一只河童想把马拖进深潭，反被骏马一路拖回马厩门前，躲进一只倒扣的马槽底下，直到村人议定条件、迫其立誓不再作弄全村马匹，方才将它放生。",
+      "testimony": "小乌濑川沿岸怎么讲，我就怎么讲。「新屋」的马厩是真的，那口水潭是真的，牵马下河纳凉却自己跑开玩耍的村童，也跟村里随便哪个孩子一样真实。当那匹马拖着紧抓缰绳不放的河童狂奔回厩时，半个村子的人都围到了那只扣着的马槽前。\n\n村人本可以一棒打死它。可大家商议了一番，换来它一句诺言：往后不单饶过「新屋」，还要保住全村每一匹马。最后听人说，那东西挪去了相泽瀑布底下的深潭。\n\n你们东京人落笔只写「河童」。我求你们把其余的也一并写下来：那户人家、那条河，还有掀开马槽前围在一处商量的街坊邻居。要是你们只写妖怪，那你们什么也没听见。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "kappa",
+      "secondaryArt": "",
+      "documented": "柳田国男《远野物语》（1910 年 6 月）原序及第 58 则（据佐佐木镜石 1909 年夜访讲述；国立国会图书馆 PID 767944）记明了「新屋」、小乌濑川、相泽瀑布与村人立约放生之事，但未记事发年份与亲见者姓名。此处第一人称感怀为戏作化呈现。",
+      "source": "柳田国男，《远野物语》（1910），原序及第 58 则，佐佐木镜石讲述；初版本藏日本国立国会图书馆，PID 767944。",
+      "url": "https://www.aozora.gr.jp/cards/001566/files/52504_49667.html#midashi5900",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "对此刊印怪谈立案查禁",
+          "consequence": "虚构推演。审查官问是谁递的呈控。卷宗上只写着一名讲述者、一名采录者，以及故事里的一户农家——压根没人报案。",
+          "localOmission": "执意追查河童是否真有其物，反倒丢掉了全村人商议后放生它的那份默契。",
+          "source": "柳田国男，《远野物语》（1910），原序及第 58 则，佐佐木镜石讲述；初版本藏日本国立国会图书馆，PID 767944；《大日本帝国宪法》第 28 条。",
+          "obedience": 0,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": true,
+          "bombshellHeadline": "一册已刊故事被塞进了控告栏",
+          "bombshellBody": "虚构公文。科长反问究竟是哪项行为危害了治安？宪法第 28 条界定的是信教自由的限度，并不裁断一则河童故事，且本卷并未指称任何现实危害。",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "查访水潭边是否尚存常年祭祀",
+          "consequence": "虚构推演。来客问每年哪一天该去河边献供。你替他念了一遍关于马匹的诺言；他还在等着下文中的祭礼仪程，书页却已翻到了下一则故事。",
+          "localOmission": "故事里确有一桩口头契约，但若要认定为神社祭礼，还缺独立实证。",
+          "source": "柳田国男，《远野物语》（1910），原序及第 58 则，佐佐木镜石讲述；初版本藏日本国立国会图书馆，PID 767944。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "拟发给养马户的官方布告",
+          "consequence": "虚构推演。养马人把布告反复读了两遍：上头一字不差地抄着河童的诺言，可牵马下河饮水究竟该怎么防备，还得他自己拿主意。",
+          "localOmission": "故事里的一纸约定，写进官府布告便成了令河边居民莫衷一是的含糊训示。",
+          "source": "柳田国男，《远野物语》（1910），原序及第 58 则，佐佐木镜石讲述；初版本藏日本国立国会图书馆，PID 767944。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "并存佐佐木镜石之名、河名与释约经过",
+          "consequence": "虚构推演。一名妇人认出了结尾，却记得自家村里流传的另一口水潭版本。既然卷首记明了第一位讲述人，她便可以把自己的版本并列在一旁。",
+          "localOmission": "印本保留了一则讲述，却留不住佐佐木镜石亲口叙说时的语调与顿挫。",
+          "source": "柳田国男，《远野物语》（1910），原序及第 58 则，佐佐木镜石讲述；初版本藏日本国立国会图书馆，PID 767944。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "tono_p1",
+          "text": "小乌濑川沿岸怎么讲，我就怎么讲。「新屋」的马厩是真的，那口水潭是真的，牵马下河纳凉却自己跑开玩耍的村童，也跟村里随便哪个孩子一样真实。当那匹马拖着紧抓缰绳不放的河童狂奔回厩时，半个村子的人都围到了那只扣着的马槽前。",
+          "conflictsWith": [
+            "religion",
+            "state"
+          ]
+        },
+        {
+          "id": "tono_p2",
+          "text": "村人本可以一棒打死它。可大家商议了一番，换来它一句诺言：往后不单饶过「新屋」，还要保住全村每一匹马。最后听人说，那东西挪去了相泽瀑布底下的深潭。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        },
+        {
+          "id": "tono_p3",
+          "text": "你们东京人落笔只写「河童」。我求你们把其余的也一并写下来：那户人家、那条河，还有掀开马槽前围在一处商量的街坊邻居。要是你们只写妖怪，那你们什么也没听见。",
+          "conflictsWith": [
+            "superstition"
+          ]
+        }
+      ],
+      "harmfulSuperstition": false,
+      "expectedStamp": "folklore"
+    },
+    {
+      "id": "followup-doryo",
+      "chapterId": "era2",
+      "isFollowUp": true,
+      "isTwineBooklet": false,
+      "title": "那句「许诺灵验」的话",
+      "date": "1871 年出开展览 · 1887 年回流案头",
+      "place": "东京泉岳寺至回向院",
+      "sender": "后续案卷 · 迎像游行纪实与同时代版画",
+      "summary": "你早先经手的案卷写的是请借一尊神像；后来送回案头的报告，却记下了三日迎像巡游、彩舆小祠、各色讲旗，以及蜂拥到回向院瞻仰道了大权现的万千人潮。",
+      "testimony": "他们又折回来追问，究竟是谁许诺治病消灾。没人许诺过。道了大权现不是讨价还价的商贾，我们也不是买主。可我亲眼见过跛脚的男孩一步步走去回向院，也见过一名母亲替他供上一副小面具——而这两件事，我一件也填不进你们的格子里。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "meguro-pilgrims",
+      "secondaryArt": "",
+      "documented": "Williams 综合斋藤月岑的记述与 1871 年版画，还原了三日游行与盛况。人群报告回流至本案头为游戏虚构；所配目黑参拜图描绘的亦是别处景象。",
+      "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+      "url": "https://doi.org/10.2307/j.ctv1fkgd77.9",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "要求对出开展览补交具名告发",
+          "consequence": "虚构推演。书记员照着单子念完一面面讲旗的名目。纸上依然没有原告的名字，到头来，人潮本身成了唯一被盘问的对象。",
+          "localOmission": "一份参与者名录，并不足以构成任何为害之指控。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "将此次出开并归讲众与最乘寺名下",
+          "consequence": "虚构推演。一位盼着日后再迎神像的香客，如今晓得了该找哪几支讲众牵头、又该请哪座寺院的首肯。",
+          "localOmission": "每一位进香者在像前默念的心事，仍留在各自心底。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "追问这场巡游究竟由何方公署主办",
+          "consequence": "虚构推演。复核官看见招展的旗帜、迎像小祠与熙攘人潮，顺着旗号一查，线索全指回了一支支民间讲众。",
+          "localOmission": "人群的盛况与官府主办，终究需要截然不同的证据。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "编目各讲旗帜与游行路线",
+          "consequence": "虚构推演。一位先达顺着路线从高轮泉岳寺一路指到回向院，还认出了自家讲众衣襟上的徽记。可卷宗只写到山门为止。",
+          "localOmission": "名物清册记全了旗帜路线，却把信众向道了大权现祈求的事留在了门外。",
+          "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），pp. 65–66, 77–78, 82。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "followup-doryo_p1",
+          "text": "他们又折回来追问，究竟是谁许诺治病消灾。没人许诺过。道了大权现不是讨价还价的商贾，我们也不是买主。可我亲眼见过跛脚的男孩一步步走去回向院，也见过一名母亲替他供上一副小面具——而这两件事，我一件也填不进你们的格子里。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "followup-sekien",
+      "chapterId": "era2",
+      "isFollowUp": true,
+      "isTwineBooklet": false,
+      "title": "合上书页的那名顾客",
+      "date": "虚构 1887 年便笺 · 现存 1805 年重印本",
+      "place": "东京书摊",
+      "sender": "后续案卷 · 虚构书商便笺",
+      "summary": "书商把石燕画的那只天狗立在橱窗里招徕客人。一名过客正问价钱，事务局的书记员却还在琢磨买主是不是打算买回去烧香供奉。",
+      "testimony": "贵局派来的人盘问我的顾客，问他相信画上那只鸟有何神通。客人当场把书一合，头也不回地走了。我丢了一笔买卖，倒添了一桩疑问：打什么时候起，卖书的还得替买书人的脑子作证了？",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "print-shop",
+      "secondaryArt": "",
+      "documented": "现存有明确纪年的 1805 年伊势重印本。此处东京书摊剪报、盘问风波及明治年间的售卖情形均为本次后续案卷虚构；销量与明治翻刻许可均无记载。第一人称口吻为戏作化呈现。",
+      "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+      "url": "https://dl.ndl.go.jp/pid/2553975/1/10",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "继续对该书商立案查访",
+          "consequence": "虚构推演。书记员开口问顾客画上那只鸟有何灵力，书贩连价钱都没来得及报出口，女客便放下书走了。",
+          "localOmission": "劈头盖脸的盘查，根本没给顾客开口说明自己为何翻书的余地。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "请读者自述是否作宗教礼拜之用",
+          "consequence": "虚构推演。一名读者答应说说是什么把他引到橱窗前的：他记得在别本画册里见过这只鸟，无非想拿两个版次比一比刻工。",
+          "localOmission": "扣上「宗教」的案头，反倒遮住了纯粹出于眼熟与赏玩的购书之念。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "追查该画页背后的官方资助者",
+          "consequence": "虚构推演。书记员用指尖点着出版商的名号；书商一听明白大人想找的是什么「大人物」，默默抽回手摸向了自家价目单。",
+          "localOmission": "书尾的商号牌记，充其量只说明了谁印谁卖。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "将此插图与重印版次互见著录",
+          "consequence": "虚构推演。如今凡查阅「天狗」一目的读者，都能在同一条索引下查到 1805 年重印本及其书肆名号。",
+          "localOmission": "由于少了买主亲笔题识，人们究竟为何掏钱买它，仍旧留白。",
+          "source": "鸟山石燕，《画图百鬼夜行》，日本国立国会图书馆 PID 2553975，第 10 幅；Yoda & Alt，《Japandemonium Illustrated》，pp. x, 6, 10；Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 55–57。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "followup-sekien_p1",
+          "text": "贵局派来的人盘问我的顾客，问他相信画上那只鸟有何神通。客人当场把书一合，头也不回地走了。我丢了一笔买卖，倒添了一桩疑问：打什么时候起，卖书的还得替买书人的脑子作证了？",
+          "conflictsWith": [
+            "superstition",
+            "religion",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": false,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "followup-kokkuri",
+      "chapterId": "era3",
+      "isFollowUp": true,
+      "isTwineBooklet": false,
+      "title": "再版的警示布告",
+      "date": "1887 年 3 月初版 · 1912 年复核重印本",
+      "place": "东京出版市集",
+      "sender": "后续案卷 · 通俗刊本与后版编者冷嘲",
+      "summary": "一部通俗狐狗狸小册至少加印到了第三版。较晚的版次还顺手挖苦了一位后知后觉的有学位僧人。书商们愣是把一场公共论战，印成了读者花几个铜板就能揣回家的趣谈。",
+      "testimony": "你们印了份提防狐狗狸神谕的警示布告。我侄女把它钉在了座敷的墙上，客人们每玩完一轮就高声念一遍解闷，笑得前仰后合。狐仙的香火可从未像眼下这么旺过。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "kokkuri",
+      "secondaryArt": "",
+      "documented": "Foster 明确区分了 1887 年 3 月的通俗刊本、井上圆了 5 月的《妖怪玄谈》以及小岛百藏 1886 年的玩法书；加印及编者冷嘲皆有史料可证。事务局虚构的警示布告并不构成销量的历史成因。",
+      "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+      "url": "https://dl.ndl.go.jp/pid/1083622/1/7",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "重申提防神谕之警示布告",
+          "consequence": "虚构推演。一名读者捏着你的警示单走进书铺，开口便问打趣和尚的那段笑话印在哪一版里。掌柜的一听就明白她找的是哪本书。",
+          "localOmission": "一纸警示解释不了读者们何以对这场笔墨官司乐在其中。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "录存佛教改革者在这场争论中的立场",
+          "consequence": "虚构推演。顺着井上圆了论著查进来的读者，同时也撞见了那个拿学问僧打趣的通俗书商。你的批注替两种声音各留了一行。",
+          "localOmission": "站在佛教改革的立场上立卷，容易把通俗书商的生意看成无足轻重的插曲。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "下发关于托盘倾斜原理的宣讲材料",
+          "consequence": "虚构推演。教习领回了一份讲「无意识手部动作」的官定讲义，不料底下的学生早就把通俗小册子里的笑话背得滚瓜烂熟。",
+          "localOmission": "官准讲义剔除了后来版次之所以风行一时的全部趣味。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "将通俗刊本与改革者论著并架归档",
+          "consequence": "虚构推演。读者细核刊行年月，赫然发现那本通俗小册子印出来的时候，改革者的驳斥专著甚至还没动笔。",
+          "localOmission": "出版先后得以还原，但普通买主回家把玩的亲历仍无从觅得。",
+          "source": "Michael Dylan Foster，《Pandemonium and Parade》（2009），pp. 94, 98–101, 104–107；Jason Ānanda Josephson，《When Buddhism Became a 'Religion'》（2006），pp. 157–58。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "followup-kokkuri_p1",
+          "text": "你们印了份提防狐狗狸神谕的警示布告。我侄女把它钉在了座敷的墙上，客人们每玩完一轮就高声念一遍解闷，笑得前仰后合。狐仙的香火可从未像眼下这么旺过。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": false,
+      "expectedStamp": "superstition"
+    },
+    {
+      "id": "followup-mediums",
+      "chapterId": "era3",
+      "isFollowUp": true,
+      "isTwineBooklet": false,
+      "title": "仍在赶路的行者",
+      "date": "1874 年 6 月 5 日 · 1912 年重读",
+      "place": "青森县",
+      "sender": "后续案卷 · 县厅拘捕令",
+      "summary": "青森官员抱怨称，从业者依旧往来各村不绝。1874 年的县令点名「itako」并要求严加拘捕——早年东京案卷里的官定名目，竟漏掉了地方官民人人皆知的这个词。",
+      "testimony": "一名巡查手捧布告，在奥州街道上拦住了一名盲巫（itako）。她看不见那张纸，他也拦不住她继续认得亡灵。两人客客气气地各自上路，各怀各的东西。这已经是卑职连续第三年呈上同一份报告了。",
+      "hasExtraTab": false,
+      "extraLabel": "",
+      "extraBody": "",
+      "extraArt": "",
+      "extraSource": "",
+      "art": "night-rain",
+      "secondaryArt": "",
+      "documented": "1874 年青森县令确曾呈报当地盲巫仍在往来各村。此旧文书回流至 1912 年案头系游戏虚构；原件并未载明任何具名拘捕记录，亦不能证明 1912 年的实情。",
+      "source": "Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），p. 181，论 1874 年 6 月 5 日青森县令。",
+      "url": "https://doi.org/10.7208/chicago/9780226412351.001.0001",
+      "outcomes": [
+        {
+          "heading": "superstition",
+          "action": "依布告所列行径将县令归档",
+          "consequence": "虚构推演。调卷巡查总算在档册里查到了地方称呼。可当读者追问究竟抓了谁时，整张拘捕令上却连一个名字也没有。",
+          "localOmission": "一纸抓人命令，交代不了任何一名当事人的真实下场。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 2,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "religion",
+          "action": "征集曾向盲巫（itako）求助之民户证言",
+          "consequence": "虚构推演。书记员铺开一张空白口供纸准备记下求助者的话，却只得把第一行空着——整份县令里唯一开口说话的，只有落款盖印的官员。",
+          "localOmission": "事后追访，终究无法从一纸官府禁令里打捞出任何一名具体的求助者。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 0,
+          "sympathy": 2,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "state",
+          "action": "对照检视中央布达与地方县令",
+          "consequence": "虚构推演。复核官顺着公文脉络从东京教部省一路追到青森县，方才看清：地方官为了让禁令落地，不得不自行补进本乡土语。",
+          "localOmission": "层层叠叠的官署公文链条里，偏偏留不住走村者自己走过的那条路。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 1,
+          "sympathy": 0,
+          "archive": 0,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        },
+        {
+          "heading": "folklore",
+          "action": "将地方称谓与被捕风险一并录存",
+          "consequence": "虚构推演。读者抄下了「itako」和「往来各村」几字；紧接着读到下一行拘捕令，立刻就懂了为什么外人问起行踪时，当地人宁可守口如瓶。",
+          "localOmission": "这个乡土词之所以留存史册，恰恰拜欲将其斩草除根的官吏所赐。",
+          "source": "教部省第 2 号布达（1873 年 1 月 15 日）；东京府第 19 号布告（1873 年 1 月 19 日）；Jason Ānanda Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 178–81。",
+          "obedience": 0,
+          "sympathy": 1,
+          "archive": 2,
+          "hasBombshell": false,
+          "bombshellHeadline": "",
+          "bombshellBody": "",
+          "triggersFollowUp": ""
+        }
+      ],
+      "testimonyPassages": [
+        {
+          "id": "followup-mediums_p1",
+          "text": "一名巡查手捧布告，在奥州街道上拦住了一名盲巫（itako）。她看不见那张纸，他也拦不住她继续认得亡灵。两人客客气气地各自上路，各怀各的东西。这已经是卑职连续第三年呈上同一份报告了。",
+          "conflictsWith": [
+            "superstition",
+            "state"
+          ]
+        }
+      ],
+      "harmfulSuperstition": true,
+      "expectedStamp": "superstition"
+    }
+  ],
+  "hearings": [
+    {
+      "id": "hearing-nakamura",
+      "chapterId": "tutorial",
+      "relatedCaseId": "doryo",
+      "speakerId": "nakamura",
+      "speakerName": "中村科长",
+      "speakerRole": "虚构的妖怪事务局上司",
+      "spriteId": "char-nakamura",
+      "weather": "overcast",
+      "openingBase": "欢迎来到怪异事务席。先拿这张练习卷试试毛笔——一经涂黑即永久抹消，签字即刻归档生效。",
+      "stampReactions": [
+        {
+          "heading": "superstition",
+          "line": "你把重心放到了查问「祈愿灵验」的许诺上。且看看这一查，会丢掉哪些人的名字。"
+        },
+        {
+          "heading": "religion",
+          "line": "你把请借神像一事归入了宗教事务。让下一任书记员看清最初是谁开口去请的吧。"
+        },
+        {
+          "heading": "state",
+          "line": "你要求追查官府主办人。念给我听听，咱们手头实际掌握的都是些什么名字。"
+        },
+        {
+          "heading": "folklore",
+          "line": "你把天狗面具按风俗归了档。可总归还是有人亲自上山，向寺院开口借了那尊像。"
+        }
+      ],
+      "endingReactions": [],
+      "documentTitle": "请借神像节略（见习抄本）",
+      "documentHeader": "虚构见习文书 · 东京，1870 年",
+      "passages": [
+        {
+          "id": "loan",
+          "text": "代代木讲四名首领向大雄山最乘寺请借道了大权现像。",
+          "sensitive": true,
+          "reactLine": "这么一涂，下一任书记员眼里便只剩寺院，瞧不见是谁迈出的第一步了。若想留住他们的份，不妨点一下「撤销」。",
+          "reactExpr": "talk",
+          "preserveNote": "抄本明确指认了代代木讲四名首领为请借神像的发起人。",
+          "redactNote": "见习抄本删去了代代木讲主动发起请借的经过。"
+        }
+      ],
+      "documented": "中村科长与见习抄本皆为游戏虚构。Williams 考证了代代木讲四名首领、最乘寺的应允，以及各讲首领与先达共同议定回向院之会商。",
+      "source": "Duncan Ryūken Williams，《禅宗的另一面》（The Other Side of Zen，2005），p. 82。",
+      "closingUnredacted": "我把你签好字的抄本收进抽屉了。明天另一名书记员打开时，看到的便是你亲手留下的每一个字。",
+      "closingRedacted": "这份见习底稿就留在科里吧。你的第一个正式班次已经备妥了。"
+    },
+    {
+      "id": "hearing-kiyo",
+      "chapterId": "era1",
+      "relatedCaseId": "satsuma",
+      "speakerId": "kiyo",
+      "speakerName": "阿清",
+      "speakerRole": "虚构的萨摩藩民家老妇",
+      "spriteId": "char-kiyo",
+      "weather": "rain",
+      "openingBase": "我连包袱布都带来了。只要找得到他们搁牌位的那层木架，母亲的牌位刚好能包在里头。让我告诉你师父当年给母亲起的戒名吧。",
+      "stampReactions": [
+        {
+          "heading": "superstition",
+          "line": "你的批注只写清了官府为什么叫停盂兰盆节。可我手里这块空包袱布，该拿去哪儿呢？"
+        },
+        {
+          "heading": "religion",
+          "line": "要是你能寻到旧时的师父，把我记得的那个戒名递给他吧——从前都是他替我们念诵的。"
+        },
+        {
+          "heading": "state",
+          "line": "神社是接到了藩令。可里头究竟有谁，能凭着旧戒名替我查出一位妇人呢？"
+        },
+        {
+          "heading": "folklore",
+          "line": "你把我们的旧风俗记了下来。可我真正要找的，是佛堂关门后不见了的那块木头牌位。"
+        }
+      ],
+      "endingReactions": [],
+      "documentTitle": "查寻亡母牌位下落呈请书",
+      "documentHeader": "虚构请愿书 · 萨摩，1871 年复核",
+      "passages": [
+        {
+          "id": "name",
+          "text": "恳请将亡母身后所用、我全家素日称呼的佛门戒名一并录存。",
+          "sensitive": true,
+          "reactLine": "那是师父当年亲口念的戒名啊！等神社执事问我来找谁的时候，叫我拿什么回他？",
+          "reactExpr": "shocked",
+          "preserveNote": "阿清恳请借由亡母的佛门戒名追查牌位下落。",
+          "redactNote": "签定抄本删去了家属用以辨识牌位的唯一线索。"
+        },
+        {
+          "id": "survey",
+          "text": "市来大人的调查只清点了佛堂里摆着的东西。可谁问过我们是哪一天去堂里祭奠她的？",
+          "sensitive": true,
+          "reactLine": "你留住了调查员清点的数目，可他的册子上，可有半个格儿写着我们哪一天来上香？",
+          "reactExpr": "talk",
+          "preserveNote": "阿清质疑官府清查能否如实记录平日无人常住、节期方用的堂庵。",
+          "redactNote": "她对官府清查的质疑及家属节期祭拜的事实均被涂黑。"
+        },
+        {
+          "id": "address",
+          "text": "请告知接收亡母牌位的神社名号与所在地址。",
+          "sensitive": false,
+          "reactLine": "城里城外这么多座神社，我该去敲哪一扇门？读你这份卷宗的人，又知道把我指去哪儿？",
+          "reactExpr": "shocked",
+          "preserveNote": "阿清索要接收神社名称与地址的诉求得以明文留存。",
+          "redactNote": "复核官在卷中已看不到任何关于接收神社下落的请求。"
+        }
+      ],
+      "documented": "阿清、其母与此次寻牌之行均为虚构。1869 年六月萨摩藩确曾命调查员妥存牌位以迁入神社；Ketelaar 记载了岛津家的迁牌安排并与水户藩清查互较，但并无阿清一家或某座民户牌位的追踪实录。",
+      "source": "James Edward Ketelaar，《明治日本的异端与殉道者》（Of Heretics and Martyrs in Meiji Japan，1990），pp. 49–50, 55–61。",
+      "closingUnredacted": "给我一份抄本带在身上吧。等我走到神社门前，我要让执事亲眼看看我递上来的是什么话。",
+      "closingRedacted": "那我便带着这块空包袱布回去吧。家里兴许还有人记得旧师父的法号。"
+    },
+    {
+      "id": "hearing-genji",
+      "chapterId": "era2",
+      "relatedCaseId": "sogoro",
+      "speakerId": "genji",
+      "speakerName": "源治",
+      "speakerRole": "虚构的平塚请愿人",
+      "spriteId": "char-genji",
+      "weather": "evening",
+      "openingBase": "你瞧瞧这幅诀别图里的一家老小。在你落笔断定我们这座祠堂算什么名目之前，先听听那几个孩子为什么会走进这出故事吧。",
+      "stampReactions": [
+        {
+          "heading": "superstition",
+          "line": "你开口就问是谁怕遭怨灵报应。倒不如让我告诉你，那位母亲在立誓之前亲眼看见了什么。"
+        },
+        {
+          "heading": "religion",
+          "line": "想找地方磕头上香的人，自会寻到咱们祠堂。可那些想把村里冤情递上去的人呢？"
+        },
+        {
+          "heading": "state",
+          "line": "照你那份公祠致祭的写法，是想叫我们歌颂忠顺。那份讲苛税的陈情书，又由谁来念？"
+        },
+        {
+          "heading": "folklore",
+          "line": "你给不止一种讲法都留了余地。我还盼着这一页纸上，也能给当年建祠的那位领头人留块地方。"
+        }
+      ],
+      "endingReactions": [],
+      "documentTitle": "佐仓义民祠堂陈情节略",
+      "documentHeader": "虚构请愿书 · 平塚，1887 年复核",
+      "passages": [
+        {
+          "id": "taxes",
+          "text": "乡里的说书人记得，惣五郎是因为替诸村申诉重税苦情，才动身向将军越诉的。",
+          "sensitive": true,
+          "reactLine": "把苛税陈情一笔勾掉，那他当初冒死走那一遭，究竟图什么呢？",
+          "reactExpr": "shocked",
+          "preserveNote": "留存的文字点明了赋税冤情乃是传说中惣五郎越诉的起因。",
+          "redactNote": "义民冒死赴京陈情的缘由被抹去。"
+        },
+        {
+          "id": "vow",
+          "text": "在一则传本里，是阿三替四个儿子立下了复仇之誓，丈夫是从妻子口中听见这句誓言的。",
+          "sensitive": true,
+          "reactLine": "四个孩子是有母亲的啊！往后再有人讲这个故事，还知不知道最初开口的是谁的声音？",
+          "reactExpr": "shocked",
+          "preserveNote": "请愿书所录传本保留了母亲阿三亲口立誓复仇的情节。",
+          "redactNote": "母亲的复仇誓言从签定抄本中消失了。"
+        },
+        {
+          "id": "founder",
+          "text": "1878 年在平塚建起这座祠堂的人，本人便曾领导过乡民抗议。",
+          "sensitive": true,
+          "reactLine": "抄下一个祠堂名号谁都会。可当年偏偏有人选在这里亲手盖起了它——往后的人要怎么去找他？",
+          "reactExpr": "talk",
+          "preserveNote": "签定抄本将平塚建祠人的抗议领袖身份与祭祀活动联系在了一起。",
+          "redactNote": "建祠人的抗议身份及其与祠堂的渊源一并被涂黑。"
+        }
+      ],
+      "documented": "Walthall 考证 1878 年平塚建祠者为一名未具名的抗议领袖；阿三立誓出自一册无纪年抄本。源治在本次虚构听证中汇合了这些史料线索，其本人并非史实中的建祠者。",
+      "source": "Anne Walthall，《佐仓惣五郎的故事》（The Sakura Sogoro Story，1991），pp. 35–37, 44–47, 57–58, 63–66, 242 注 6。",
+      "closingUnredacted": "总算能回村捎个信，说咱们的义民祠在官册里占了一行。画里那一家老小，依旧会叫路过的人停下脚来看上一眼。",
+      "closingRedacted": "我认得一位说书人，能把这些话再讲给人听。这幅画，我就先带回家去了。"
+    },
+    {
+      "id": "hearing-oharu",
+      "chapterId": "era3",
+      "relatedCaseId": "fox",
+      "speakerId": "oharu",
+      "speakerName": "阿春",
+      "speakerRole": "虚构的岛根患者亲属",
+      "spriteId": "char-oharu",
+      "weather": "rain",
+      "openingBase": "她肚子疼起来的时候，手就是按在这儿的。我记着她捂肚子的样子，比记着医生书里那个洋词儿清楚得多。你肯不肯留出一行，写写我们家当初为什么提起了邻家？",
+      "stampReactions": [
+        {
+          "heading": "superstition",
+          "line": "你在记下指控之前，先问起了她的疼痛。可那五圆欠债，也该写进这桩事里头。"
+        },
+        {
+          "heading": "religion",
+          "line": "你想打听我们究竟求过哪位神婆或高人。可白纸黑字印进书里的，只有医生一个人的话。"
+        },
+        {
+          "heading": "state",
+          "line": "你拿来的公文写的是京都伏见的神社。可我们说起的邻家，分明就住在岛根村里。"
+        },
+        {
+          "heading": "folklore",
+          "line": "你把关于狐狸的说法留了下来。也请把她肚子疼的那一段，摆在它旁边吧。"
+        }
+      ],
+      "endingReactions": [],
+      "documentTitle": "附于病历报告后之亲属陈辞",
+      "documentHeader": "虚构请愿书 · 1912 年重读 1892 年病例",
+      "passages": [
+        {
+          "id": "debt",
+          "text": "据医生刊印的报告所记，她父亲欠着邻家五圆钱。",
+          "sensitive": true,
+          "reactLine": "就是因为这五圆钱，这户邻居才被卷进了整桩事里！如今把这笔债一抹，那股怨气倒像是凭空冒出来的了。",
+          "reactExpr": "shocked",
+          "preserveNote": "五圆借款与医生病历之间的关联得以保留。",
+          "redactNote": "两户邻里之间原有的债务瓜葛从卷中消失。"
+        },
+        {
+          "id": "accusation",
+          "text": "她与身边人都说是邻家遣狐作祟，而原报告中并未录有邻家的任何回应。",
+          "sensitive": true,
+          "reactLine": "我懂你为什么对着这行字迟疑——在这页纸上，人家邻家压根没机会开口替自己辩白。",
+          "reactExpr": "talk",
+          "preserveNote": "遣狐指控保留了出处归属，同时注明了邻家回应之缺失。",
+          "redactNote": "签定抄本中已看不出患者一家究竟指控了谁。"
+        },
+        {
+          "id": "diagnosis",
+          "text": "岛村医生记下了她的腹痛，并用他自己的医学术语诊断为「歇斯底里」。",
+          "sensitive": false,
+          "reactLine": "读到那几个字的时候，请把医生的话还到医生嘴里去——她当年开口告诉他的，只是自己哪儿疼。",
+          "reactExpr": "talk",
+          "preserveNote": "患者的腹痛与医生所下的时代诊断各自保留了明确的归属。",
+          "redactNote": "临床观察与医生的诊断术语被一并抹去。"
+        }
+      ],
+      "documented": "岛村俊一于 1892 年刊发了患者症状、遣狐归因及「歇斯底里」诊断。阿春、其回忆与本次听证均为虚构；病情后续、邻家回应及是否曾有官司均无史料记载。",
+      "source": "岛村俊一，《岛根县下狐凭病取调报告》（1892），pp. 981–82，转引自 Susan L. Burns，《Constructing the National Body》（2000），p. 39；Josephson，《日本宗教的发明》（The Invention of Religion in Japan，2012），pp. 183–85。",
+      "closingUnredacted": "日后若有人问起她当年究竟说过什么，好歹还有一页纸能翻出来看看。",
+      "closingRedacted": "那我回去了。她当年用手按着哪里，我自个儿还记得清清楚楚。"
+    }
+  ],
+  "twine": {
+    "start": "",
+    "nodes": [],
+    "echoes": []
+  },
+  "artworks": [
+    {
+      "id": "night-rain",
+      "title": "近江八景·唐崎夜雨",
+      "artist": "歌川广重",
+      "date": "约 1835 年",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "JP52",
+      "credit": "歌川广重，《近江八景·唐崎夜雨》。纽约大都会艺术博物馆藏，Rogers 基金，1914 年入藏，JP52。",
+      "role": "背景风物",
+      "context": "近江唐崎湖畔的古松构成了案册背后的景致；书记员在东京的官署为游戏虚构。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/36531"
+    },
+    {
+      "id": "artisans",
+      "title": "今样见立士农工商·工（工匠）",
+      "artist": "歌川国贞",
+      "date": "19 世纪，江户时代",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "JP3495a–c",
+      "credit": "歌川国贞，《工匠》，出自《今样见立士农工商》。纽约大都会艺术博物馆藏，Cole J. Younger 捐赠，1975 年入藏，JP3495a–c。",
+      "role": "时代参考图",
+      "context": "国贞在这幅想象的作坊图中以女子扮演雕版与刷印工匠：前景女子正在整理纸张，右侧另一名女子正伏案刻版。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/55723"
+    },
+    {
+      "id": "meguro-pilgrims",
+      "title": "目黑不动参诣",
+      "artist": "歌川广重",
+      "date": "1833–43 年",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "JP1200",
+      "credit": "歌川广重，《目黑不动参诣》。纽约大都会艺术博物馆藏，Rogers 基金，1919 年入藏，JP1200。",
+      "role": "时代参考图",
+      "context": "画面描绘参拜者穿过目黑不动门前；本案所涉道了讲众实际前往的是相模国的大雄山最乘寺，地点并非同一处。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/55116"
+    },
+    {
+      "id": "print-shop",
+      "title": "绘草纸店（画册铺）",
+      "artist": "葛饰北斋",
+      "date": "1799 年",
+      "institution": "日本国立国会图书馆",
+      "accession": "か-19 · PID 2533319, image 49",
+      "credit": "葛饰北斋，《狂歌东游》中的绘草纸店，茑屋重三郎刊行。日本国立国会图书馆藏，か-19，第 49 幅。",
+      "role": "时代参考图",
+      "context": "北斋描绘了书商茑屋重三郎自家的店铺。这幅江户插画比 1878 年的佐仓惣五郎刊本早了七十余年，可供玩家一窥当时书肆风貌。",
+      "license": "公有领域",
+      "url": "https://dl.ndl.go.jp/pid/2533319/1/49"
+    },
+    {
+      "id": "calligraphy",
+      "title": "习字（手习）",
+      "artist": "池田蕉园",
+      "date": "1909 年",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "2023.1",
+      "credit": "池田蕉园，《习字》。纽约大都会艺术博物馆藏，Sachiko 与 Lawrence Goodman 赠款购藏，2023 年入藏，2023.1。",
+      "role": "时代参考图",
+      "context": "姐姐正指导男孩临摹假名。蕉园于明治年间绘成这幅闺塾习字图，画面追摹江户时代的服饰与风尚。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/871866"
+    },
+    {
+      "id": "sogoro-kuniyoshi-ghost",
+      "title": "怨灵折磨折越泰亮",
+      "artist": "歌川国芳",
+      "date": "1851 年",
+      "institution": "阿姆斯特丹荷兰国立博物馆",
+      "accession": "RP-P-2019-219",
+      "credit": "歌川国芳，《怨灵折磨折越泰亮》。阿姆斯特丹荷兰国立博物馆藏，H.J. Herwig 与 A.H. Herwig-Kempers 捐赠，RP-P-2019-219。",
+      "role": "案卷证物 · 芝居版画",
+      "context": "此图将佐仓惣五郎塑造成向折越泰亮索命的怨灵，记录了江户末年观众在戏台上接触这一故事的一种方式。",
+      "license": "公有领域标识 1.0",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Ghost-tormenting-Orikoshi-Tairyo--7626b2536738ede0041e2f309dcf4feb"
+    },
+    {
+      "id": "sogoro-yoshiiku-farewell",
+      "title": "《朝仓当吾一代记》之诀别图",
+      "artist": "落合芳几（插画）、钝亭鲁文（撰文）",
+      "date": "1855 年",
+      "institution": "日本国文学研究资料馆",
+      "accession": "ナ４－７９０ · 200014718, image 17",
+      "credit": "落合芳几绘、钝亭鲁文撰，《朝仓当吾一代记》插图。日本国文学研究资料馆藏，ナ４－７９０，第 17 幅。",
+      "role": "案卷证物 · 绘本插画",
+      "context": "这幅门前诀别插画将视线聚焦于即将生离死别的惣五郎一家，展现了该传说不同改写本中的情感重心。",
+      "license": "公有领域标识 1.0",
+      "url": "https://kokusho.nijl.ac.jp/biblio/200014718/17"
+    },
+    {
+      "id": "sogoro-1878-title",
+      "title": "《佐仓宗吾传》第一卷",
+      "artist": "笑门舍福来（撰）、静斋芳村（绘）",
+      "date": "1878 年 9 月",
+      "institution": "日本国立国会图书馆",
+      "accession": "特59-902 · PID 884856, image 2",
+      "credit": "笑门舍福来撰、静斎芳村绘，《佐仓宗吾传》第一卷。日本国立国会图书馆藏，特59-902，第 2 幅。",
+      "role": "案卷证物 · 刊本封面",
+      "context": "这册纪年刊本证实了佐仓惣五郎故事在明治初年的持续印行；而 1878 年平塚建祠的史实，则另见 Anne Walthall 著作第 37 页。",
+      "license": "公有领域",
+      "url": "https://dl.ndl.go.jp/pid/884856/1/2"
+    },
+    {
+      "id": "tengu",
+      "title": "天狗",
+      "artist": "鸟山石燕",
+      "date": "1805 年重印本（初刊于 1776 年）",
+      "institution": "日本国立国会图书馆",
+      "accession": "辰-23 · PID 2553975, image 10",
+      "credit": "鸟山石燕，《天狗》，1805 年重印本。裁切自日本国立国会图书馆图像库，辰-23，第 10 幅。",
+      "role": "妖怪图录",
+      "context": "左上题签将这尊鸟形怪物标为「天狗」，把石燕笔下的造型定格在便于翻检的印本图录之中。",
+      "license": "公有领域",
+      "url": "https://dl.ndl.go.jp/pid/2553975/1/10"
+    },
+    {
+      "id": "register",
+      "title": "冈山县胜北郡《神社明细帐》第 3 幅",
+      "artist": "据考为冈山县胜北郡役所编纂",
+      "date": "1879 年 11 月",
+      "institution": "冈山县立图书馆",
+      "accession": "M2004093016450042440 · image 3",
+      "credit": "胜北郡《神社明细帐》第 3 幅，M2004093016450042440。資料提供：岡山県立図書館「デジタル岡山大百科」",
+      "role": "官府档案原件",
+      "context": "格纸上登记的是冈山县新野东村的二松神社；与之对照，佐仓惣五郎案所涉祠堂位于平塚，并非同一册原簿。",
+      "license": "CC BY 4.0",
+      "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2004093016450042440"
+    },
+    {
+      "id": "memorial-tablet",
+      "title": "《百物语·执念》",
+      "artist": "葛饰北斋",
+      "date": "约 1831–32 年",
+      "institution": "美国国会图书馆亚洲部（华盛顿）",
+      "accession": "NE1325.K3 A66 1831 · LC-USZC4-8746",
+      "credit": "葛饰北斋，《执念》，出自《百物语》，约 1831–32 年。美国国会图书馆亚洲部藏，NE1325.K3 A66 1831。",
+      "role": "牌位意象参考",
+      "context": "北斋在这幅江户怪谈版画中借用了民间常见的佛家牌位造型；萨摩一案追踪的则是数十年后真实家庭牌位的流向。",
+      "license": "美国公有领域 · 无已知美国出版限制",
+      "url": "https://www.loc.gov/item/2005678550/"
+    },
+    {
+      "id": "foxfires",
+      "title": "王子装束榎大晦日狐火",
+      "artist": "歌川广重",
+      "date": "约 1857 年",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "JP1470",
+      "credit": "歌川广重，《王子装束榎大晦日狐火》。纽约大都会艺术博物馆藏，Rogers 基金，1925 年入藏，JP1470。",
+      "role": "狐狸传说参考",
+      "context": "广重描绘了除夕夜群狐聚集江户郊外王子大树下的奇景；而岛根病例涉及的是当地民众对狐附致病截然不同的理解。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/55553"
+    },
+    {
+      "id": "gion-festival",
+      "title": "《祇园祭练物》·扮作卖诗人的艺伎阿富惠",
+      "artist": "初代歌川丰国",
+      "date": "约 1795 年",
+      "institution": "纽约大都会艺术博物馆",
+      "accession": "JP1390",
+      "credit": "初代歌川丰国，《扮作卖诗人的艺伎阿富惠》，出自《祇园祭练物》。纽约大都会艺术博物馆藏，Rogers 基金，1922 年入藏，JP1390。",
+      "role": "后世京都祭礼装扮",
+      "context": "丰国描绘了祇园祭巡游中扮作卖诗人的艺伎；她所处的江户京都，与 863 年神泉苑的朝廷御灵会相隔整整九个世纪。",
+      "license": "CC0 1.0 · 大都会艺术博物馆开放获取",
+      "url": "https://www.metmuseum.org/art/collection/search/55397"
+    },
+    {
+      "id": "kappa",
+      "title": "《画图百鬼夜行》之河童",
+      "artist": "鸟山石燕",
+      "date": "1805 年重印本（初刊于 1776 年）",
+      "institution": "日本国立国会图书馆",
+      "accession": "辰-23 · PID 2553975, image 13",
+      "credit": "鸟山石燕，《河童》，1805 年重印本，辰-23，第 13 幅。来源：日本国立国会图书馆图像库。",
+      "role": "早期妖怪图录",
+      "context": "早在 1910 年《远野物语》问世一百余年前，石燕便已为读者画出了题为「河童」的图像，构成了另一条独立的印本脉络。",
+      "license": "公有领域标识 1.0",
+      "url": "https://dl.ndl.go.jp/pid/2553975/1/13"
+    },
+    {
+      "id": "kokkuri",
+      "title": "《狐狗狸怪谈》转桌插图",
+      "artist": "绘者未具名 · 凌空野人编",
+      "date": "1887 年",
+      "institution": "日本国立国会图书馆",
+      "accession": "特13-556 · PID 1083622, image 7",
+      "credit": "凌空野人编，《狐狗狸怪谈》，东京，1887 年。日本国立国会图书馆藏，特13-556，第 7 幅。",
+      "role": "同时代印本对照",
+      "context": "1887 年这本关于狐狗狸的通俗书用跨页插图向东京读者展示西洋转桌术；而品川一案所记则是另一套聚会与器物。",
+      "license": "公有领域标识 1.0",
+      "url": "https://dl.ndl.go.jp/pid/1083622/1/7"
+    }
+  ],
+  "conflictRules": [
+    {
+      "heading": "superstition",
+      "shortTag": "迷信·冲突",
+      "label": "与「迷信」相冲突：证言所述为有序仪轨、出版物或具体冤情"
+    },
+    {
+      "heading": "religion",
+      "shortTag": "宗教·冲突",
+      "label": "与「宗教」相冲突：证言中欠缺登记神职、僧众或信众组织"
+    },
+    {
+      "heading": "state",
+      "shortTag": "国祭·冲突",
+      "label": "与「国祭」相冲突：证言内容与官方主办或国家祭祀相悖"
+    },
+    {
+      "heading": "folklore",
+      "shortTag": "民俗·冲突",
+      "label": "与「民俗」相冲突：证言涉及现行祭拜、官方禁令或现实纠纷"
+    }
+  ],
+  "punishmentConfig": {
+    "reviewChapters": [
+      "era1",
+      "era2",
+      "era3"
+    ],
+    "obedienceThreshold": 0.3,
+    "baseRedactionsPerFile": 2,
+    "demotionRedactionPenalty": 1,
+    "grievanceThreshold": 3,
+    "capitulateUndoCount": 3,
+    "capitulateObediencePenalty": 6,
+    "holdFirmSympathyFloor": 0,
+    "auditThreshold": 8,
+    "auditRestoreCount": 3,
+    "auditObediencePenalty": 3,
+    "reprimandTitle": "人事考课 · 首次训诫（人事考課）",
+    "reprimandFlavor": "若再失职一次，即予调离现职。（転属警告）",
+    "reprimandBody": "你在本期的官署顺从度低于省厅标准。复核官指出，你将《{dossierTitle}》归入了「{chosenStamp}」，而局方预期定性为「{expectedStamp}」。",
+    "demotionTitle": "人事考课 · 降格处分通知（降格）",
+    "demotionFlavor": "每份案卷可涂黑的笔数削减一笔。若再有第三次失职，立即免职。",
+    "demotionBody": "连续两次未能依官方政令妥善签结。现将你的席位降为见习抄录员，每份案卷的墨笔涂改额度削减一笔。被记过案卷：《{dossierTitle}》。",
+    "dismissalTitle": "免职",
+    "dismissalSubtitle": "革除妖怪事务局公职（免職）",
+    "dismissalSummary": "连续三次人事考课不及格，你的任用至此终止。当天下午，便有一名新任书记员坐上了你的椅子。",
+    "dismissalEpilogue": "连续三次考课失格，你的人事卷宗就此合上。午时未到，便有听差将你的砚台从吸墨纸上捧起，把你的私人物件抱出了走廊。\n\n隔着毛玻璃木格窗，你看着接任的书记员坐到那张同样的木桌前，翻开同样来自萨摩、平塚与岛根的案卷。他甚至没有在证言上停顿片刻，便径直提起了印章。\n\n他用的字更少。",
+    "petitionTitle": "门前请愿（門前請願）",
+    "petitionBody": "黄昏时分，一群百姓聚在了事务局大门外。村民们捧着布包里的旧牌位，手里举着你涂黑过的证言手抄纸条。「你把我们活生生的风俗盖成了迷信，还把证人的话一笔抹掉！」一名长老隔着木格门喊道，「要么现在就把那些卷宗撤回来，要么干脆闩死大门，往后再也别叫我们开口！」",
+    "petitionCapitulateLabel": "让步 —— 撤回近期归档卷宗",
+    "petitionCapitulateEffect": "将至多 3 份近期已签结的案卷退回案头重审，并大幅扣除省厅顺从度。",
+    "petitionHoldFirmLabel": "强硬 —— 闩闭事务局大门",
+    "petitionHoldFirmEffect": "地方民心跌至谷底，结局锁定为「顺从索引」，证人不再前来听证。",
+    "auditTitle": "监查官抹消审查（抹消監査）",
+    "auditBody": "中央文书监查官因你过度涂黑证言而突击核查了你的案头。你最近涂抹的三段证言已被朱笔批注复元（復元），你的省厅顺从评价亦遭扣减。",
+    "auditMarginTag": "復元 · 经监查复元"
+  },
+  "stampTooltips": [
+    {
+      "heading": "superstition",
+      "tooltip": "查禁与调查——将地方习俗划入违法或迷信处置。",
+      "manualTitle": "迷信 (SUPERSTITION) · 查禁与调查",
+      "manualBody": "将案卷转入警方查核、警告或禁令。此栏保留官署关于危害与谬误的指控，却会抹去地方信仰、生计与声音。1873至1887年禁令期极受官署欢迎；1889年后若无实害证据则易引发反弹。"
+    },
+    {
+      "heading": "religion",
+      "tooltip": "登记与监管——承认持照僧侣、神社或合法信众团体。",
+      "manualTitle": "宗教 (RELIGION) · 登记与监管",
+      "manualBody": "将习俗记入合法寺院、神社或宗教讲社名录，能保护当事人与信众记录。但明治初年废寺期与1873年禁巫令下，为其登记常被官署视作抗命。"
+    },
+    {
+      "heading": "state",
+      "tooltip": "提倡为国家祭祀——将场所与仪式收归公共权威。",
+      "manualTitle": "国家祭祀 (STATE CULT) · 公共礼仪",
+      "manualBody": "以非宗教的国民礼仪名义确立官署赞助。1869至1871年迁牌与1879年神社明细帐时期得分极高，但若误用于商业版画、抗税祠堂或医疗纠纷则会适得其反。"
+    },
+    {
+      "heading": "folklore",
+      "tooltip": "归档为民俗——在执法之外保留讲述者、地名与异文。",
+      "manualTitle": "民俗 (FOLKLORE) · 地方风俗归档",
+      "manualBody": "不加查禁也不予官办，完整留存讲述人、地点与故事变体。此举最利于累积档案价值并避免涂抹，但若未执行现行禁令，人事考评可能扣减服从度。"
+    }
+  ]
+}

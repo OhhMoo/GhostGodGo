@@ -1,0 +1,133 @@
+{
+  "id": "sogoro",
+  "title": "The ghost of Sakura",
+  "place": "Hiratsuka",
+  "date": "1878",
+  "prompt": "How should the file record a protest leader’s decision to build a shrine for Sōgorō?",
+  "account": "In 1851 the bookseller Fujiokaya Yūzō recorded the crowds drawn by a kabuki production of Sōgorō’s story. He also copied versions of the story and the petition that Sōgorō was said to have taken to the shogun. In 1878 a protest leader in Hiratsuka built a shrine to worship the petitioner.",
+  "extra": "An undated manuscript from Aizu-Wakamatsu calls Sōgorō the headman of Kami Iwabashi in the Sakura domain. Its telling gives his wife the words of the curse against the lord’s family after their children were condemned.",
+  "outcome": "Historian Anne Walthall documents the 1878 shrine in 1991. Her account names neither the Hiratsuka founder nor an official who registered the shrine. The earlier accounts tell of a seventeenth-century grievance at Sakura.",
+  "source": "Anne Walthall, “The Sakura Sogoro Story,” in Peasant Uprisings in Japan (1991), pp. 35, 44–47 (legend and variants), 37 (Hiratsuka shrine and Fujiokaya’s diary), and 242 n. 6 (historical sources for protesters’ uses of the story).",
+  "choices": [
+    {
+      "id": "superstition",
+      "label": "Superstition",
+      "entry": "Refer claims that Sōgorō protects protesters for inquiry before proposing any restriction at Hiratsuka.",
+      "omission": "The question of a spirit’s powers displaces the grievance that made Sōgorō a figure for protesters.",
+      "delta": [
+        1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "religion",
+      "label": "Religion",
+      "entry": "Enter the shrine as a place of worship and request testimony about the founder and its worshippers.",
+      "omission": "Under shrine affairs, the founder’s role in a protest becomes hard to find.",
+      "delta": [
+        0,
+        2,
+        -1
+      ]
+    },
+    {
+      "id": "state",
+      "label": "State cult",
+      "entry": "Refer Sōgorō’s shrine for consideration as a public memorial to a petitioner.",
+      "omission": "Official commemoration would give a public sponsor credit for a shrine a local protest leader built.",
+      "delta": [
+        -2,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": "folklore",
+      "label": "Folklore",
+      "entry": "Archive the Hiratsuka foundation alongside the diary’s accounts of how people retold Sōgorō’s petition.",
+      "omission": "A file of stories can hide the fact that someone gave worshippers a physical place to honor him.",
+      "delta": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "label": "The founder’s part in a protest",
+      "text": "Keep the shrine builder’s role in the entry. A reader looking for people who took their grievances to the authorities should be able to find the Hiratsuka shrine.",
+      "page": 2
+    },
+    {
+      "label": "The bookseller’s audience",
+      "text": "Keep Fujiokaya’s account of people traveling to Edo for the play. Someone far from Hiratsuka could know Sōgorō from a theater, a poster or a book.",
+      "page": 0
+    },
+    {
+      "label": "O-San’s vow",
+      "text": "Keep O-San’s name beside her vow to avenge her sons. A heading for Sōgorō’s vengeful ghost leaves out the mother who speaks in this version.",
+      "page": 1
+    }
+  ],
+  "supplement": {
+    "label": "Rereading the evidence · Mimasaka · 1871",
+    "title": "A protest leader writes for the puppet stage",
+    "text": "Seven years before the shrine was built in Hiratsuka, a leader of the 1871 peasant uprising in Mimasaka wrote a puppet play praising Sōgorō. Historian Anne Walthall records the writing of the play. She gives no account of a performance.",
+    "source": "Anne Walthall, “The Sakura Sogoro Story,” Peasant Uprisings in Japan (1991), p. 37 and p. 242 n. 6.",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/P/bo3655518.html",
+    "question": "Where should another reader find the Mimasaka play in your ledger?",
+    "options": [
+      {
+        "label": "Beside the Hiratsuka founder",
+        "entry": "See also the Mimasaka uprising of 1871. One leader praised Sōgorō in a puppet play. A protest leader in Hiratsuka built him a shrine in 1878."
+      },
+      {
+        "label": "Beside the Edo theater",
+        "entry": "See also the puppet play from Mimasaka. Twenty years after Sōgorō drew kabuki audiences in Edo, a protest leader took up the story as a playwright."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "label": "Edo · Kabuki and woodblock print · 1851",
+      "title": "The ghost at the lord’s shoulder",
+      "text": "Lord Orikoshi grips his sword. At his shoulder is the ghost of Sakura Sōgorō. In the legend, Sōgorō was a village headman who challenged his lord over taxes. When the story reached the Edo kabuki stage in 1851, the bookseller Fujiokaya Yūzō recorded that people came from neighboring provinces to see it. Other theaters put on their own versions. Novels and posters followed.",
+      "source": "Utagawa Kuniyoshi, Ghost tormenting Orikoshi Tairyô (1851), Rijksmuseum, RP-P-2019-219. Anne Walthall, Peasant Uprisings in Japan (1991), p. 35 on the legend and p. 37 on Fujiokaya’s diary.",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Ghost-tormenting-Orikoshi-Tairyo--7626b2536738ede0041e2f309dcf4feb",
+      "art": "sogoro-kuniyoshi-ghost",
+      "alt": "A blue-faced ghost hunches over Orikoshi Tairyō, who sits gripping his sword. A red flame rises between them.",
+      "credit": "Utagawa Kuniyoshi, Ghost tormenting Orikoshi Tairyô, 1851. Rijksmuseum, RP-P-2019-219. Gift of H.J. Herwig and A.H. Herwig-Kempers.",
+      "collection": "https://www.rijksmuseum.nl/en/collection/object/Ghost-tormenting-Orikoshi-Tairyo--7626b2536738ede0041e2f309dcf4feb",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseLabel": "Public domain"
+    },
+    {
+      "label": "Sakura and Edo · A legend of the seventeenth century",
+      "title": "A petition on a bamboo pole",
+      "text": "An undated manuscript tells how Sōgorō waited beneath a bridge at Ueno. When the shogun passed overhead, he held up the villagers’ petition on a bamboo pole. It listed the taxes that left families short of grain. The lord had Sōgorō, his wife O-San and their four sons put to death. In this telling, O-San vows to avenge the children. The illustration shows the family’s farewell in a separate book published in 1855.",
+      "source": "Aizu-Wakamatsu manuscript, translated in Walthall (1991), pp. 57–58, 63–66. Illustration by Ochiai Yoshiiku, Asakura Tōgo ichidaiki (1855), National Institute of Japanese Literature, ナ4-790, image 17.",
+      "url": "https://kokusho.nijl.ac.jp/biblio/200014718/17",
+      "art": "sogoro-yoshiiku-farewell",
+      "alt": "Sōgorō holds a woven hat near his face on the road. His family watches from the house across the two-page spread.",
+      "credit": "Ochiai Yoshiiku, the family farewell in Asakura Tōgo ichidaiki, 1855. National Institute of Japanese Literature, ナ４－７９０, image 17.",
+      "collection": "https://kokusho.nijl.ac.jp/biblio/200014718/17",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseLabel": "Public domain"
+    },
+    {
+      "label": "Hiratsuka · 1878 · Historian’s note",
+      "title": "A protest leader builds a shrine",
+      "text": "In 1878 a protest leader in Hiratsuka built a shrine where people could worship Sōgorō. Historian Anne Walthall records the founder’s part in a protest. Her account gives no name or official ruling. That same year, readers could still buy Sōgorō’s story. The illustrated title page here belongs to a book published in September.",
+      "source": "Anne Walthall, “The Sakura Sogoro Story,” Peasant Uprisings in Japan (1991), p. 37 and p. 242 n. 6. Shōmonsha Fukurai, Sakura Sōgo den (1878), vol. 1, National Diet Library, Japan, PID 884856, image 2.",
+      "url": "https://dl.ndl.go.jp/pid/884856/1/2",
+      "art": "sogoro-1878-title",
+      "alt": "The title of Sakura Sōgo den fills the right page above a woven hat. Three men stand under lines of writing on the left.",
+      "credit": "Shōmonsha Fukurai, Sakura Sōgo den, vol. 1, illustrated by 静斎芳村, September 1878. National Diet Library, Japan, PID 884856, image 2.",
+      "collection": "https://dl.ndl.go.jp/pid/884856/1/2",
+      "license": "https://www.ndl.go.jp/en/use/reproduction",
+      "licenseLabel": "Public domain"
+    }
+  ]
+}

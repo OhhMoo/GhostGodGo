@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e3439">
+<meta name="description" content="An illustrated, playable sugoroku board of ten historical case files.">
+<title>Ghost God Go</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="board.css">
+<link rel="stylesheet" href="folio-reader.css">
+<script defer src="cases-early.js"></script>
+<script defer src="cases-late.js"></script>
+<script defer src="story-files.js"></script>
+<script defer src="story-art.js"></script>
+<script defer src="opportunity-files.js"></script>
+<script defer src="folio-reader.js"></script>
+<script defer src="board-play.js"></script>
+</head>
+<body>
+<svg class="sprite" width="0" height="0" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-fan" viewBox="0 0 48 48"><g fill="currentColor"><path d="M23 37Q16 19 24 2q8 16 1 35ZM21 37Q11 27 8 10q12 7 14 25ZM18 36Q5 33 1 20q13 2 19 14Zm8 1q3-18 14-27-2 16-13 26Zm2-2q8-12 19-15-4 12-19 17ZM22 36h4v10h-4z"/></g><path d="M6 28q7 9 17 10m19-10q-8 9-18 10" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0v4" stroke="currentColor" stroke-width=".8"/></pattern>
+
+<symbol id="book-art" viewBox="0 0 120 80"><g stroke="currentColor" stroke-linejoin="round"><path d="m14 22 32-9 58 16-7 34-33 7-54-15z" fill="currentColor"/><path d="m17 20 31-9 51 15-7 32-29 8-52-14z" fill="#e9dfc4"/><path d="M48 12 41 43l22 21 6-32L48 12" fill="url(#hatch)"/><path d="m19 24 22-7-6 24-21 7z" fill="#667e7b"/><g stroke="#f1ead4" fill="none"><path d="m19 42 7-11 2 3 9-11m-18 24 10-10 5-2"/></g><path d="m70 35 22-6m-23 10 22-6m-23 10 22-6m-23 10 20-6m-20 10 15-4M53 57l6 5" fill="none"/></g></symbol>
+<symbol id="fan-art" viewBox="0 0 120 80"><g transform="translate(27,3) scale(1.38)" color="#a53b2e"><use href="#i-fan" width="48" height="48"/></g><path d="M25 66q23 10 56 1m-48 5q17 4 36 0" fill="none" stroke="currentColor"/><g fill="none" stroke="#f5dfbb" stroke-width="1"><path d="M60 15v40M42 27l14 27m-23-14 22 15m23-29L63 53m23-13-21 14"/></g></symbol>
+<symbol id="temple-art" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M17 70h88m-79-3h69M33 43v19h55V43" stroke-width="3"/><path d="M41 43v17m9-17v17m21-17v17m9-17v17M36 62h49m-55 3h60"/><path d="M14 42q26-3 40-23h12q14 18 39 22-39 9-91 1Z" fill="currentColor"/><path d="M17 42q37 5 84-1M32 38q17-5 23-14m31 14Q73 34 64 24m-29 16q18-3 23-15m25 15Q69 35 63 25" stroke="#e3dcc2"/><path d="M53 20q-2-3 1-5l7 2 8-2q2 2-1 5Zm3 28h10v13H56z" fill="url(#hatch)"/><path d="m17 66 5-4 5 5m-16 3 4-4 5 4m78-2 5-5 5 4"/></g></symbol>
+<symbol id="stone-art" viewBox="0 0 120 80"><g stroke="currentColor" fill="none" stroke-linejoin="round"><path d="m33 65 6-9 42-3 9 8-2 5-51 4z" fill="url(#hatch)"/><path d="M45 55 47 21Q47 12 62 7l9 7 3 39-4 4-25 1Z" fill="#69817c"/><path d="m62 7 4 9 4 39 4-2-3-39z" fill="currentColor"/><path d="M50 20q4-6 10-7M51 27l5-2m-4 7 6-2m-6 9 6-2m-6 9 8-2M32 70q29 3 62-3" stroke="#eee7ce"/><path d="M16 70q10-3 18-2m54-3 19 1m-91 4-3-8m5 7 3-13m0 10 5-4m65 2 1-10m2 9 6-9m-16 8-3-7"/></g></symbol>
+<symbol id="kokkuri-art" viewBox="0 0 120 80"><g stroke="currentColor" fill="none" stroke-linejoin="round"><ellipse cx="57" cy="63" rx="36" ry="6" fill="url(#hatch)" stroke="none"/><path d="m43 33-12 29 4 2 17-27m20-3 7 27 5-1-5-29m-19 9-2 26 4 1 5-28" fill="currentColor"/><path d="M26 25q22-10 57-7l12 8-1 6-31 10-38-10z" fill="#748881"/><path d="m26 25 36 9 33-8m-33 8 1 8" stroke="#f2e8cb"/><ellipse cx="60" cy="23" rx="12" ry="3" fill="url(#hatch)"/></g></symbol>
+<symbol id="fox-art" viewBox="0 0 120 80"><g fill="currentColor" stroke="currentColor" stroke-linejoin="round"><path d="M77 56q-5-20-18-23l-7-7 1-13-9 8-12-7 2 14-8 12 13 3q2 13-3 17l-8 6 17-1 8-6q0 6 9 7 23 4 32-11 5-10 2-25-4 14-13 16 3-6 1-11-2 13-7 21Z"/><path d="M31 39q6-7 11-6m-2 10q5-4 10-5m11 4q9 8 10 18m-26 3q13-14 5-16m32 16q11-6 13-15" fill="none" stroke="#ece0c0"/><circle cx="38" cy="31" r="1.4" fill="#f4e7bd" stroke="none"/></g><path d="M19 69q29 3 76-1" fill="none" stroke="currentColor"/></symbol>
+<symbol id="water-art" viewBox="0 0 120 80"><path d="M10 48q20-27 40-9 7 8 12 6-23-24-3-35 12-6 22 1-15-1-13 11 5 14 22 8-2 6-9 9 10 5 24-4-10 15-27 18 14 6 29 0-23 22-60 13-16-7-35 3Z" fill="currentColor"/><g fill="none" stroke="#ede4c8" stroke-width="1.5"><path d="M16 49q17-15 32-3 25 20 44 1M15 56q15-10 31 0 19 13 42 3m-49-18q15 6 25 12m-1-39q-13 14 6 29m-4-31q-9 12 4 23"/></g><path d="M19 31q10-7 19-4m47-7 7-3m0 8 8-3" stroke="currentColor" fill="none"/></symbol>
+<symbol id="shrine-art" viewBox="0 0 120 80"><g stroke="currentColor" fill="currentColor" stroke-linejoin="round"><path d="M22 14q35 9 76-1l-4 8q-33 8-68 0zm6 14h63v4H28zm9 3 5 1-2 31-6 1zm40 1 5-1 5 32-6 1z"/><path d="M31 40h58v4H31zM55 25h10v13H55z"/><path d="M10 71q27-6 48-3 19 3 52-3m-87 9q18-3 31-3" stroke-width="1.2" fill="none"/><path d="M23 17q34 7 72-1" fill="none" stroke="#eee4c7"/></g></symbol>
+<symbol id="brush-art" viewBox="0 0 120 80"><g stroke="currentColor" stroke-linejoin="round"><path d="m19 40 49-16 30 20-43 22-39-21z" fill="url(#hatch)"/><path d="m20 35 53-15 27 23-48 18-36-20z" fill="#e7dbb8"/><path d="m25 40 40-11m-35 15 25-7m-17 10 21-6m1 10 19-6" fill="none"/><path d="m57 46 28-35 4 3-27 35-12 6z" fill="currentColor"/><path d="m64 38 20-25" stroke="#eee5c8"/><ellipse cx="87" cy="57" rx="13" ry="5" fill="currentColor"/><path d="M74 57v6q13 7 26-1v-5" fill="url(#hatch)"/></g></symbol>
+<symbol id="ledger-art" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linejoin="round"><path d="m25 26 55-13 17 37-54 19-19-37z" fill="currentColor"/><path d="m24 22 54-13 18 35-54 18-18-34z" fill="#87998b"/><path d="m28 24 47-11 15 29-45 15z"/><path d="m46 24 21-5 5 9-22 6z" fill="#eee7ce"/><path d="m48 38 26-8m-25 12 31-10m-29 14 22-7m-43-8 12 25m0 8 48-15m-44 19 46-16" stroke="#eee7ce"/></g></symbol>
+
+<symbol id="screens" viewBox="0 0 162 104">
+  <g fill="none" stroke="currentColor" stroke-width=".9" opacity=".24"><path d="M8 23v51l32-4V27Zm6 5v40l21-3V31Zm8 2v36m5-35v34M14 40l21 1m-21 8h21m-21 10l21-2m78-12 31-3v31l-31-3zm6 2 20-2v22l-20-2zm6 0v19m6-20v20m-12-12h20"/></g>
+  <path d="m0 78 33-4 32 4-8 2-30-2-27 4zm118-7 44 4v3l-44-5z" fill="currentColor" opacity=".17"/>
+</symbol>
+<symbol id="mats-art" viewBox="0 0 120 80">
+  <defs><g id="rush-mat"><path d="m0 6 16-5 13 6-16 6z" fill="#d8bb83" stroke="currentColor" stroke-width="1"/><path d="m3 6 11 5 12-4m-18-2 11 5m-6-7 10 5" fill="none" stroke="currentColor" opacity=".64" stroke-width=".7"/></g></defs>
+  <g fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M16 60h86l4 4H12z" fill="#84988b"/><path d="m22 58 2-28 73-2 3 30z" fill="#cabe9d"/><path d="M29 54V31l14 3v20zm15-20 14-4v23l-14 3zm15-4 14 3v20l-14 2zm15 3 15-4v22l-15 3z" fill="#e5c992"/><path d="M20 29q17-4 30-14h23q11 9 28 12-39 8-81 2Z" fill="currentColor"/><path d="M27 28q37 4 68-1" stroke="#e6d0a5"/></g>
+  <g><use href="#rush-mat" transform="translate(24 45) scale(.76)"/><use href="#rush-mat" transform="translate(48 45) scale(.76)"/><use href="#rush-mat" transform="translate(72 45) scale(.76)"/><use href="#rush-mat" transform="translate(15 55)"/><use href="#rush-mat" transform="translate(47 55)"/><use href="#rush-mat" transform="translate(79 55)"/></g>
+</symbol>
+<symbol id="frame-flower" viewBox="0 0 32 32">
+  <g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M16 3q10 8 0 13Q6 11 16 3Zm13 13q-8 10-13 0 5-10 13 0ZM16 29q-10-8 0-13 10 5 0 13ZM3 16q8-10 13 0-5 10-13 0Z"/><circle cx="16" cy="16" r="3"/></g>
+</symbol>
+<symbol id="hills" viewBox="0 0 162 104"><g fill="currentColor" opacity=".14"><path d="m-12 66 22-15 10 1 20-18 12 8 9-3 14 10 23-21 21 14 11-4 33 23 12 1v18H-8Z"/><path d="M-4 72q20-9 35-8l23-5 19 6 22-6 15 3 24-12 28 6v19H-4z"/></g><g stroke="currentColor" opacity=".25" stroke-width=".8" fill="none"><path d="M7 80h22m109-11h18m-137 14h13m88-9h19m-7 6h12M37 47l4-5 5 3m51-7 4-4 9 7"/></g></symbol>
+<symbol id="reed" viewBox="0 0 162 104"><g stroke="currentColor" stroke-width="1.1" opacity=".52" fill="none"><path d="M-3 89q30-5 49-2m65 3q21-5 59-4M5 85q9-4 20-3m112 0 21-3m-142 7-2-14m3 14 6-9m-6 7-8-6m135 7-4-9m4 8 6-14m-1 12 6-6"/></g></symbol>
+<symbol id="cloud" viewBox="0 0 65 15"><path d="M1 10h15q-3-5 4-5h9q-1-5 6-5h6q7 0 6 5h12q6 0 5 4H46l-4 3H21l-4 2H3" fill="none" stroke="currentColor" stroke-width=".9" opacity=".32"/></symbol>
+<symbol id="whitecaps" viewBox="0 0 162 104"><g fill="none" stroke="currentColor" stroke-width=".8" opacity=".36"><path d="M-4 84q10-7 19-2t15 1m67 9q10-7 19-2t15 1m-114 1q10-7 19-2t15 1m70-12q10-7 19-2t15 1M4 97q8-4 17-3m109 2q11-5 24-4"/></g></symbol>
+<symbol id="branches" viewBox="0 0 162 104"><g fill="none" stroke="currentColor" opacity=".38"><path d="M-2 98q20-12 32-36m-19 26-1-12m7 5 11-4m-3-4 1-10M164 98q-16-8-22-22m9 12 1-8m-3 3-7-2"/><path d="m11 79-5-7q5 1 5 7Zm14-9 5-11q0 6-5 11Zm-5 9 12-5q-3 5-12 5Zm128 4-8-6q5 0 8 6Z" fill="currentColor"/></g></symbol>
+<symbol id="die-1" viewBox="0 0 90 90"><g fill="#a63d2f"><circle cx="45" cy="43" r="6.1"/></g></symbol>
+<symbol id="die-2" viewBox="0 0 90 90"><g fill="#273f46"><circle cx="34" cy="32" r="2.75"/><circle cx="56" cy="54" r="2.75"/></g></symbol>
+<symbol id="die-3" viewBox="0 0 90 90"><g fill="#273f46"><circle cx="34" cy="32" r="2.75"/><circle cx="45" cy="43" r="2.75"/><circle cx="56" cy="54" r="2.75"/></g></symbol>
+<symbol id="die-4" viewBox="0 0 90 90"><g fill="#273f46"><circle cx="34" cy="32" r="2.75"/><circle cx="56" cy="32" r="2.75"/><circle cx="34" cy="54" r="2.75"/><circle cx="56" cy="54" r="2.75"/></g></symbol>
+<symbol id="die-5" viewBox="0 0 90 90"><g fill="#273f46"><circle cx="34" cy="32" r="2.75"/><circle cx="56" cy="32" r="2.75"/><circle cx="34" cy="54" r="2.75"/><circle cx="56" cy="54" r="2.75"/><circle cx="45" cy="43" r="2.75"/></g></symbol>
+<symbol id="die-6" viewBox="0 0 90 90"><g fill="#273f46"><circle cx="34" cy="32" r="2.75"/><circle cx="56" cy="32" r="2.75"/><circle cx="34" cy="54" r="2.75"/><circle cx="56" cy="54" r="2.75"/><circle cx="34" cy="43" r="2.75"/><circle cx="56" cy="43" r="2.75"/></g></symbol>
+</defs></svg>
+<main>
+<section class="arrival" id="briefing" aria-labelledby="briefing-title">
+  <div class="appointment">
+    <figure class="clerk-print">
+      <div class="clerk-plate">
+        <div class="print-sun" aria-hidden="true"></div>
+        <svg class="print-hills" viewBox="0 0 200 105" preserveAspectRatio="none" aria-hidden="true"><use href="#hills" width="200" height="105"/></svg>
+        <img class="clerk-art" src="assets/records-clerk.webp" alt="Your clerk wears round spectacles and carries a red ledger." fetchpriority="high">
+      </div>
+      <figcaption><span class="portrait-caption">The records clerk</span><span>Your figure on the board</span></figcaption>
+    </figure>
+    <div class="appointment-copy">
+      <p class="eyebrow">Tokyo Prefecture · June 1912</p>
+      <h1 id="briefing-title" tabindex="-1">Ghost God Go</h1>
+      <p class="assignment">At the fictional Monster Affairs Bureau, you share a desk and a ledger. What will the next clerk know from the few lines you leave behind?</p>
+      <fieldset class="seat-picker">
+        <legend>Clerks at this desk</legend>
+        <label><input type="radio" name="seats" value="1"><span>Solo</span></label>
+        <label><input type="radio" name="seats" value="2" checked><span>Two</span></label>
+        <label><input type="radio" name="seats" value="3"><span>Three</span></label>
+        <label><input type="radio" name="seats" value="4"><span>Four</span></label>
+      </fieldset>
+      <details id="name-clerks"><summary>Name your clerks</summary><div id="clerk-names"></div></details>
+      <ol class="play-guide" aria-label="How to play">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="7" fill="#f3dfb7" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="6" fill="#a54435"/></svg><div><strong>Open a story.</strong><span>Roll the die or pick a picture. The memorial stone opens Sōgorō’s file. The envelope holds extra evidence.</span></div></li>
+        <li><svg viewBox="6 5 104 72" aria-hidden="true"><use href="#book-art" width="120" height="80"/></svg><div><strong>Read, then file.</strong><span>Turn the pages. Choose a stamp, edit your entry, and sign it.</span></div></li>
+        <li><svg viewBox="6 5 104 72" aria-hidden="true"><use href="#brush-art" width="120" height="80"/></svg><div><strong id="last-step-title">Pass the desk.</strong><span id="last-step-copy">The next clerk reads your entry, reopens the sources, and signs a margin note.</span></div></li>
+      </ol>
+      <div class="desk-start-actions">
+        <button type="button" id="enter-board" class="enter-board"><span>Unfold the board</span><span aria-hidden="true">→</span></button>
+        <button type="button" id="open-feature" class="feature-link">Read Sōgorō first</button>
+        <a id="illustrated-casebook" class="feature-link" href="slice/">Play the illustrated Sakura casebook</a>
+      </div>
+      <span id="saved-progress" hidden></span>
+    </div>
+  </div>
+</section>
+<section id="play-board" class="table" aria-label="Ghost God Go picture board" hidden>
+<div class="frame">
+<div class="rail" aria-hidden="true"></div>
+<div class="board" role="group" aria-label="Ten historical case files. Choose a picture or roll the die. The book opens the ledger.">
+<section class="landscape" aria-label="Illustrated mountain and lake">
+<svg class="panorama" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+  <linearGradient id="evening" x2="0" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#739b9c"/><stop offset=".43" stop-color="#bac6ac"/><stop offset="1" stop-color="#f4d1a1"/>
+  </linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#c4cbb0"/><stop offset=".56" stop-color="#85a6a0"/><stop offset="1" stop-color="#426c76"/></linearGradient>
+  <linearGradient id="fuji" x2=".66" y2="1"><stop stop-color="#627d83"/><stop offset=".65" stop-color="#486a75"/><stop offset="1" stop-color="#91a49a"/></linearGradient>
+  <pattern id="sky-lines" width="43" height="8" patternUnits="userSpaceOnUse"><path d="M1 7h19m6 0h7" stroke="#485f6b" opacity=".18" stroke-width=".6"/></pattern>
+  <pattern id="water-lines" width="86" height="17" patternUnits="userSpaceOnUse"><g stroke="#375f6a" opacity=".42" fill="none" stroke-width=".95"><path d="M0 5q13-1 26 .2m25 .5 27-.3M14 13q14-1 29-1m5 .5h9"/></g></pattern>
+  <g id="tree-bough"><path d="M-4 0Q-2-8 3-12l2 3 5-7 3 4 5-6 2 5 6-3 1 4 9-3-2 4 8-1-4 5 5 1q-12 9-36 7Z" fill="#203f48"/><g stroke="#90a596" fill="none" stroke-width=".8" opacity=".85"><path d="m3-2 5-7m-2 7 6-6m-1 7 6-9m-2 7 7-5m-3 7 8-5m-4 6 10-4"/></g></g>
+  <g id="tree"><path d="M-4 1q6-22 2-40l-11-13 2-2 12 10 4-19 3 1-3 30 11-9 2 2-14 14L1 1Z" fill="#233f48"/><use href="#tree-bough" transform="translate(1 -55) scale(.52)"/><use href="#tree-bough" transform="translate(0 -39) scale(-.7 .7)"/><use href="#tree-bough" transform="translate(5 -35) scale(.64)"/><use href="#tree-bough" transform="translate(-11 -48) scale(-.44 .44)"/></g>
+  <g id="island-gate" fill="#974931" stroke="#58392b" stroke-width=".7"><path d="M0 1q19 4 39-.5l-1.2 3.3q-18 3-36 0ZM3 7h32v1.9H3zM6 8h3.5l-1 18H5.2zm23.2 0h3l1.8 18H31zM4 13h30v1.6H4z"/><path d="M.2 1q17 3 38-.5" fill="none" stroke="#283f42" stroke-width="2.3"/></g>
+  <g id="crane" stroke-linejoin="round"><path d="M0 1q-10-10-23-11 7 2 10 7l-8-3q7 7 17 10L2 5q5 0 13-7l11-3-10 .2Q23-12 29-16 15-13 6-4L1-.5Z" fill="#f4edda" stroke="#2c4750" stroke-width=".95"/><path d="m-23-10 11 4 5 5-7-3-7-2 5 4-4-1q-5-4-7-6Zm46-3 6-3-5 5-8 5 3-4Z" fill="#253e49"/><path d="m12-1 10-2 5 .5" stroke="#253e49" stroke-width=".8" fill="none"/><path d="m-3 3-9 7m10-7-8 9" stroke="#744a39" stroke-width=".9"/></g>
+</defs>
+<path fill="url(#evening)" d="M0 0h640v271H0z"/>
+<path fill="url(#sky-lines)" d="M0 0h640v259H0z"/>
+<circle class="setting-sun" cx="432" cy="101" r="46" fill="#ca644a"/>
+<g class="veil" stroke="#f0d8ad" stroke-linecap="round" opacity=".77" fill="none"><path d="M36 89h74m-50 4h95m50-33h60m-30 4h59M385 114h72m-27 4h76m24-53h88m-61 5h70" stroke-width="2.2"/><path d="M20 122h37m69-57h72m306 32h32m-2 4h54m-207 36h80" stroke-width="1.3"/></g>
+<path d="m0 202 48-13 23 7 46-16 29 5 27-17 28 7 36-27 19 11 38-15 31 17 22-13 44 24 50-21 20 12 41-17 32 5 16-11 50 15 41-17 35 11 28-11v83H0z" fill="#99aba1"/>
+<path d="M45 245q71-15 116-43 65-43 103-96l18 2 14-3 13 4q44 64 102 95 47 26 115 42Z" fill="url(#fuji)"/>
+<path d="M186 187q39-35 78-81l18 2 14-3 13 4q14 22 33 43l-20-13 8 17-23-22 6 18-16-20-9 9-5-6-15 17 6-16-19 17 4-14-30 26 8-14Z" fill="#eae4c9"/>
+<g stroke="#a2afa1" fill="none" stroke-width="1.3" opacity=".85"><path d="m268 135-16 23-6 3-13 18m58-43-15 28-14 19m39-48 14 28 23 23m-44-38 7 20 19 29m-66-35-4 8-30 24m113-34 14 18 25 17"/></g>
+<path d="m0 183 29-11 30 14 18-7 26 15 28-1 38 18 22-7 41 18 31 2 51 14 37-8 19-9 24 3 34-19 20 1 27-18 17 1 34-15 23 2 48-24 21 4 39-17 25-1v122H0z" fill="#6f8b89"/>
+<path d="M0 210q59-15 103 6l34-2 46 16 44 2 55 14 70-3 49-15 25 3 51-17 22 2 41-17 36 1 64-22v73H0Z" fill="#486e74"/>
+<path d="M0 238q67-10 126-1t129 9q60-4 118-3 71 0 130-16 55-14 137-10v203H0z" fill="url(#lake)"/>
+<path d="M0 240q67-11 126-1t129 9q60-4 118-3 71 0 130-16 55-14 137-10v203H0z" fill="url(#water-lines)"/>
+<g fill="#f3deba" opacity=".75"><path d="M64 255q58-5 117 0l-53 2zm241 5q40-4 98-5l-61 5zm51 3 62-4-20 3zm-129 17q83-5 126-3l-76 4zm231 19 100-5-41 4zm-418 30 89-6-26 4zm205-6 57-6 64 2-88 2zm170 22 103-6-51 5z"/></g>
+<g class="distant-gate"><g transform="translate(456 235) scale(.73)"><use href="#island-gate"/><path d="M-32 30q19-7 40-4l37-2 11 4 26 1-31 5h-82Z" fill="#345760"/><path d="m-31 35 46 2 36-3" fill="none" stroke="#e0caa7"/></g>
+</g>
+<g class="sail"><path d="M299 297q20 6 44-2-6 10-25 9Z" fill="#294950"/><path d="M320 296v-35l2 1v35z" fill="#3b5250"/><path d="m322 263 17 25-17 4Z" fill="#f6e6c3" stroke="#657c77" stroke-width="1"/><path d="m325 268 8 19-8 3" fill="none" stroke="#d3baa1"/><path d="m302 306 31 1-17 2z" fill="#628785"/></g>
+<path d="M0 324q38-16 67-14l32-11 22 2 21-7 43 4-20 6 32 5-30 4-12 5-70 5-35 9-50 8Z" fill="#42676c"/>
+<g transform="translate(132 301) scale(.36)"><use href="#tree"/></g><g transform="translate(117 303) scale(.25)"><use href="#tree"/></g><g transform="translate(159 300) scale(.24)"><use href="#tree"/></g>
+<path d="M0 367q34-5 62-17l39 1 52-12 51 0-19 6 22 1-32 8 16 4-24 11-66 6-58 22-43 3Z" fill="#294e58"/>
+<g stroke="#91a99a" fill="none" stroke-width="1.3"><path d="m13 365 49-11 39 2 42-10m-111 24 43-10m40-5 25-4m14 1 26-6"/></g>
+<path d="M0 397q43-13 92-14l31-9 41 3 24 9 41 6-19 6q36 5 73 22H0Z" fill="#223e48"/>
+<g transform="translate(53 385) scale(1.24)"><use href="#tree"/></g><g transform="translate(92 380) scale(.73)"><use href="#tree"/></g><g transform="translate(149 380) scale(.44)"><use href="#tree"/></g>
+<path d="M640 300q-18 3-30 20l-14 5-7 10 33-3-14 9-51 10 25 5-45 17-52 8 15 5-45 13-31 21h216Z" fill="#284953"/>
+<g transform="translate(637 324) scale(.95)"><use href="#tree"/></g><g transform="translate(612 328) scale(.58)"><use href="#tree"/></g><g transform="translate(573 355) scale(.57)"><use href="#tree"/></g><g transform="translate(519 383) scale(.32)"><use href="#tree"/></g>
+<g fill="none" stroke="#8f9e8e" stroke-width="1"><path d="m489 391 50-12 20-2m-7-7 34-10m10-12 34-12m-608 65 44-14m-14 18 56-12m7 6 30-9m439-24 25-11"/></g>
+<g class="flock"><g class="birds"><use href="#crane" transform="translate(163 87) rotate(-7) scale(.82)"/><use href="#crane" transform="translate(125 105) rotate(4) scale(.59)"/><use href="#crane" transform="translate(191 73) rotate(-2) scale(.48)"/></g></g>
+</svg>
+<button type="button" id="open-packet" aria-label="Open supplementary evidence" aria-haspopup="dialog">
+  <svg viewBox="0 0 62 46" aria-hidden="true"><path d="m4 12 46-9 7 29-46 10Z" fill="#c7b688" stroke="#344d46" stroke-width="1.5"/><path d="m4 14 48-5 4 29-48 5Z" fill="#f2dfb0" stroke="#344d46" stroke-width="1.5"/><path d="m5 15 24 12 22-17M9 41l15-17m12-2 18 13" fill="none" stroke="#80775f" stroke-width="1.25"/><circle cx="29" cy="26" r="4" fill="#9f4837"/></svg>
+</button>
+</section>
+
+<button type="button" class="tile start" id="roll" aria-label="Roll the die and open a case">
+  <span id="start"><span id="piece" aria-hidden="true"><img src="assets/records-clerk.webp" alt=""></span></span>
+  <svg class="dice" viewBox="0 0 90 90" aria-hidden="true" focusable="false">
+    <ellipse cx="46" cy="74" rx="26" ry="4" fill="#112a2e" opacity=".4"/>
+    <g class="cube">
+      <path d="m22 28 11-11q2-2 5-2h34q4 0 3 4l-7 12-39 5Z" fill="#f6e5bb" stroke="#233c40" stroke-width="1.4"/>
+      <path d="m65 30 10-13v36q0 4-2 7l-8 10-7-4z" fill="#bda171" stroke="#233c40" stroke-width="1.4"/>
+      <rect x="22" y="24" width="45" height="46" rx="5.5" fill="#f6eac9" stroke="#233c40" stroke-width="1.4"/>
+      <path d="M24 31q0-4 4-4h35" fill="none" stroke="#fff5d9" stroke-width="2"/>
+      <g fill="#6f6351"><ellipse cx="42" cy="19.5" rx="2.2" ry="1"/><ellipse cx="62" cy="19.5" rx="2.2" ry="1"/><ellipse cx="71" cy="35" rx="1" ry="2.6"/><ellipse cx="70" cy="52" rx="1" ry="2.6"/></g>
+      <use id="die-face" href="#die-1" x="0" y="3" width="90" height="90"/>
+    </g>
+  </svg>
+</button>
+<button type="button" data-case="doryo" class="tile case ochre slot-1" aria-label="Open case file: Dōryō’s traveling image">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="105" cy="24" r="13"/>
+    <use href="#cloud" x="14" y="17" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#fan-art" x="22" y="13" width="118" height="79"/>
+    <use href="#reed" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="sekien" class="tile case celadon slot-2" aria-label="Open case file: Sekien’s illustrated tengu">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="34" cy="26" r="12"/>
+    <use href="#cloud" x="90" y="23" width="51" height="12"/>
+    <use href="#screens" width="162" height="104"/>
+    <use class="subject" href="#book-art" x="22" y="13" width="118" height="79"/>
+    <use href="#branches" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="satsuma" class="tile case blush slot-3" aria-label="Open case file: The Satsuma memorial tablets">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="112" cy="28" r="14"/>
+    <use href="#cloud" x="14" y="29" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#temple-art" x="22" y="13" width="118" height="79"/>
+    <use href="#branches" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="sogoro" class="tile case cream slot-4" aria-label="Open case file: The Hiratsuka memorial to Sōgorō">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="49" cy="30" r="14"/>
+    <use href="#cloud" x="90" y="17" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#stone-art" x="22" y="13" width="118" height="79"/>
+    <use href="#reed" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="kokkuri" class="tile case gold slot-5" aria-label="Open case file: The Shinagawa kokkuri table">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="112" cy="24" r="12"/>
+    <use href="#cloud" x="14" y="23" width="51" height="12"/>
+    <use href="#screens" width="162" height="104"/>
+    <use class="subject" href="#kokkuri-art" x="22" y="13" width="118" height="79"/>
+    <use href="#branches" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="fox" class="tile case cream slot-6" aria-label="Open case file: A report of fox possession in Shimane">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="107" cy="26" r="16"/>
+    <use href="#cloud" x="14" y="29" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#fox-art" x="22" y="13" width="118" height="79"/>
+    <use href="#reed" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="tono" class="tile case celadon slot-7" aria-label="Open case file: The Tōno river bargain">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="44" cy="28" r="10"/>
+    <use href="#cloud" x="90" y="17" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#water-art" x="22" y="13" width="118" height="79"/>
+    <use href="#whitecaps" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="shrine" class="tile case ochre slot-8" aria-label="Open case file: The Shōhoku shrine register">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="102" cy="30" r="15"/>
+    <use href="#cloud" x="14" y="23" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#shrine-art" x="22" y="13" width="118" height="79"/>
+    <use href="#branches" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="mediums" class="tile case cream slot-9" aria-label="Open case file: The order concerning mediums">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="52" cy="24" r="12"/>
+    <use href="#cloud" x="90" y="29" width="51" height="12"/>
+    <use href="#screens" width="162" height="104"/>
+    <use class="subject" href="#brush-art" x="22" y="13" width="118" height="79"/>
+    <use href="#reed" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" data-case="goryo" class="tile case blush slot-10" aria-label="Open case file: The Kyoto goryō assembly">
+  <svg class="vignette" viewBox="0 0 162 104" aria-hidden="true" focusable="false">
+    <circle class="little-sun" cx="99" cy="26" r="12"/>
+    <use href="#cloud" x="14" y="17" width="51" height="12"/>
+    <use href="#hills" width="162" height="104"/>
+    <use class="subject" href="#mats-art" x="22" y="13" width="118" height="79"/>
+    <use href="#whitecaps" width="162" height="104"/>
+  </svg>
+  <i class="direction" aria-hidden="true"></i>
+</button>
+<button type="button" class="tile end" id="ledger" aria-label="Open your case ledger">
+  <svg class="ledger-picture" viewBox="0 0 162 110" aria-hidden="true"><circle class="book-halo" cx="81" cy="53" r="38"/><circle class="book-halo fine" cx="81" cy="53" r="34"/><use href="#ledger-art" x="22" y="12" width="118" height="82"/></svg>
+</button>
+
+</div><svg class="florette nw" viewBox="0 0 32 32" aria-hidden="true"><use href="#frame-flower"/></svg><svg class="florette ne" viewBox="0 0 32 32" aria-hidden="true"><use href="#frame-flower"/></svg><svg class="florette se" viewBox="0 0 32 32" aria-hidden="true"><use href="#frame-flower"/></svg><svg class="florette sw" viewBox="0 0 32 32" aria-hidden="true"><use href="#frame-flower"/></svg></div></section></main>
+<dialog id="folio" aria-label="Bureau case file"><div class="folio-inner" id="folio-content"></div></dialog>
+</body></html>

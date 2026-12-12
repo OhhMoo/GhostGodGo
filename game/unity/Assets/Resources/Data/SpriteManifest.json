@@ -1,0 +1,324 @@
+{
+  "sprites": {
+    "char-nakamura": {
+      "src": "sprites/char-nakamura.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "char-clerk": {
+      "src": "sprites/char-clerk.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "char-kiyo": {
+      "src": "sprites/char-kiyo.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "char-genji": {
+      "src": "sprites/char-genji.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "char-oharu": {
+      "src": "sprites/char-oharu.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "char-bookseller": {
+      "src": "sprites/char-bookseller.png",
+      "width": 384,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "frameNames": [
+        "idle1",
+        "idle2",
+        "blink",
+        "talk",
+        "shocked",
+        "pleased"
+      ]
+    },
+    "stamp-superstition": {
+      "src": "sprites/stamp-superstition.png",
+      "width": 48,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "stamp-religion": {
+      "src": "sprites/stamp-religion.png",
+      "width": 48,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "stamp-state": {
+      "src": "sprites/stamp-state.png",
+      "width": 48,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "stamp-folklore": {
+      "src": "sprites/stamp-folklore.png",
+      "width": 48,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "ink-superstition": {
+      "src": "sprites/ink-superstition.png",
+      "width": 64,
+      "height": 44,
+      "frameWidth": 64,
+      "frameHeight": 44,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "ink-religion": {
+      "src": "sprites/ink-religion.png",
+      "width": 64,
+      "height": 44,
+      "frameWidth": 64,
+      "frameHeight": 44,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "ink-state": {
+      "src": "sprites/ink-state.png",
+      "width": 64,
+      "height": 44,
+      "frameWidth": 64,
+      "frameHeight": 44,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "ink-folklore": {
+      "src": "sprites/ink-folklore.png",
+      "width": 64,
+      "height": 44,
+      "frameWidth": 64,
+      "frameHeight": 44,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "prop-tray": {
+      "src": "sprites/prop-tray.png",
+      "width": 128,
+      "height": 36,
+      "frameWidth": 128,
+      "frameHeight": 36,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "prop-timecard": {
+      "src": "sprites/prop-timecard.png",
+      "width": 56,
+      "height": 72,
+      "frameWidth": 56,
+      "frameHeight": 72,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "prop-stack": {
+      "src": "sprites/prop-stack.png",
+      "width": 64,
+      "height": 84,
+      "frameWidth": 64,
+      "frameHeight": 84,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "prop-brush": {
+      "src": "sprites/prop-brush.png",
+      "width": 40,
+      "height": 40,
+      "frameWidth": 40,
+      "frameHeight": 40,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "prop-undo": {
+      "src": "sprites/prop-undo.png",
+      "width": 48,
+      "height": 56,
+      "frameWidth": 48,
+      "frameHeight": 56,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "bg-office-window": {
+      "src": "sprites/bg-office-window.png",
+      "width": 160,
+      "height": 180,
+      "frameWidth": 80,
+      "frameHeight": 180,
+      "frames": 2,
+      "frameNames": [
+        "weather1",
+        "weather2"
+      ]
+    },
+    "bg-office-evening": {
+      "src": "sprites/bg-office-evening.png",
+      "width": 160,
+      "height": 180,
+      "frameWidth": 80,
+      "frameHeight": 180,
+      "frames": 2,
+      "frameNames": [
+        "weather1",
+        "weather2"
+      ]
+    },
+    "bg-office-overcast": {
+      "src": "sprites/bg-office-overcast.png",
+      "width": 160,
+      "height": 180,
+      "frameWidth": 80,
+      "frameHeight": 180,
+      "frames": 2,
+      "frameNames": [
+        "weather1",
+        "weather2"
+      ]
+    },
+    "bg-menu-dither": {
+      "src": "sprites/bg-menu-dither.png",
+      "width": 480,
+      "height": 300,
+      "frameWidth": 480,
+      "frameHeight": 300,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "bg-office-table": {
+      "src": "sprites/bg-office-table.png",
+      "width": 480,
+      "height": 300,
+      "frameWidth": 480,
+      "frameHeight": 300,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    },
+    "bg-hearing-office": {
+      "src": "sprites/bg-hearing-office.png",
+      "width": 320,
+      "height": 300,
+      "frameWidth": 160,
+      "frameHeight": 300,
+      "frames": 2,
+      "frameNames": [
+        "weather1",
+        "weather2"
+      ]
+    },
+    "bg-hearing-mat": {
+      "src": "sprites/bg-hearing-mat.png",
+      "width": 320,
+      "height": 300,
+      "frameWidth": 320,
+      "frameHeight": 300,
+      "frames": 1,
+      "frameNames": [
+        "still"
+      ]
+    }
+  }
+}

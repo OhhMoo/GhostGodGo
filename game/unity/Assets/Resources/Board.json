@@ -1,0 +1,140 @@
+{
+  "tiles": [
+    {
+      "label": "Dispatch gate",
+      "action": "Receive the incoming Sōgorō file.",
+      "art": "night-rain",
+      "crop": "65% 62%",
+      "bounds": [
+        0,
+        0,
+        24,
+        27
+      ],
+      "foot": [
+        15,
+        21
+      ],
+      "mark": "gate"
+    },
+    {
+      "label": "Print shop",
+      "action": "Trace a printed version of the story.",
+      "art": "print-shop",
+      "crop": "50% 70%",
+      "bounds": [
+        24,
+        0,
+        49,
+        25
+      ],
+      "foot": [
+        48,
+        19
+      ],
+      "mark": "prints"
+    },
+    {
+      "label": "Stage ghost",
+      "action": "Identify the two figures in Kuniyoshi’s Sōgorō print.",
+      "art": "sogoro-kuniyoshi-ghost",
+      "crop": "50% 49%",
+      "bounds": [
+        73,
+        0,
+        27,
+        50
+      ],
+      "foot": [
+        85,
+        42
+      ],
+      "mark": "flame"
+    },
+    {
+      "label": "Family farewell",
+      "action": "Look for the family across the gutter of the book.",
+      "art": "sogoro-yoshiiku-farewell",
+      "crop": "58% 49%",
+      "bounds": [
+        76,
+        50,
+        24,
+        29
+      ],
+      "foot": [
+        88,
+        73
+      ],
+      "mark": "roof"
+    },
+    {
+      "label": "Shrine record",
+      "action": "Find the account of the shrine founder at Hiratsuka.",
+      "art": "meguro-pilgrims",
+      "crop": "63% 73%",
+      "bounds": [
+        68,
+        79,
+        32,
+        21
+      ],
+      "foot": [
+        79,
+        95
+      ],
+      "mark": "shrine"
+    },
+    {
+      "label": "Compiler’s desk",
+      "action": "Identify the 1878 edition from its title page.",
+      "art": "sogoro-1878-title",
+      "crop": "62% 46%",
+      "bounds": [
+        30,
+        77,
+        38,
+        23
+      ],
+      "foot": [
+        54,
+        94
+      ],
+      "mark": "brush"
+    },
+    {
+      "label": "Return slip",
+      "action": "Lift a slip and revisit the first clerk’s evidence.",
+      "art": "calligraphy",
+      "crop": "64% 52%",
+      "bounds": [
+        0,
+        70,
+        30,
+        30
+      ],
+      "foot": [
+        19,
+        93
+      ],
+      "mark": "letter"
+    },
+    {
+      "label": "Binding room",
+      "action": "Consult the register or collect the unopened case.",
+      "art": "register",
+      "crop": "19% 50%",
+      "bounds": [
+        0,
+        27,
+        21,
+        43
+      ],
+      "foot": [
+        12,
+        61
+      ],
+      "mark": "book"
+    }
+  ]
+}

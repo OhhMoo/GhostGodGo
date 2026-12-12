@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghost God Go · The Bureau Desk</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png?v=20261209-3">
+  <link rel="apple-touch-icon" href="favicon.png?v=20261209-3">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #111518; color: #e5dec9;
+      font-family: ui-monospace, "Courier New", monospace;
+      display: grid; place-items: center;
+    }
+    #stage {
+      position: relative;
+      width: min(100vw, 160vh);
+      height: min(100vh, 62.5vw);
+      background: #14191d;
+      border: 2px solid #2b3a44;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.72);
+    }
+    #unity-canvas {
+      display: block; width: 100%; height: 100%;
+      background: #111518;
+      image-rendering: pixelated;
+    }
+    #loading {
+      position: absolute; inset: 0;
+      display: grid; place-items: center;
+      background: #14191d;
+    }
+    .load-card {
+      width: min(360px, 84%);
+      padding: 20px 22px;
+      background: #e3ddd1; color: #1f1c20;
+      border: 3px solid #1f2d36;
+      box-shadow: 6px 6px 0 rgba(0,0,0,0.55);
+      text-align: center;
+    }
+    .load-card h1 { font-size: 18px; letter-spacing: 0.08em; color: #612638; margin-bottom: 6px; }
+    .load-card p { font-size: 12px; color: #4f4641; margin-bottom: 14px; }
+    .bar { width: 100%; height: 14px; background: #fff; border: 2px solid #1f2d36; }
+    .bar-fill { width: 0%; height: 100%; background: #612638; transition: width 0.12s linear; }
+    #fs-btn {
+      position: fixed; right: 10px; bottom: 10px; z-index: 10;
+      background: #1f2d36; color: #e5dec9;
+      border: 2px solid #612638; padding: 5px 10px;
+      font: 700 11px/1 ui-monospace, monospace; cursor: pointer;
+    }
+    #fs-btn:hover { background: #612638; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
+    <div id="loading">
+      <div class="load-card">
+        <h1>GHOST GOD GO</h1>
+        <p>Opening Bureau’s Log…</p>
+        <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+      </div>
+    </div>
+  </div>
+  <button id="fs-btn" type="button" aria-label="Toggle fullscreen">FULLSCREEN</button>
+  <script src="Build/WebBureau.loader.js?v=20261211-1"></script>
+  <script>
+    const buildRev = "20261211-1";
+    const canvas = document.querySelector("#unity-canvas");
+    const loading = document.querySelector("#loading");
+    const fill = document.querySelector("#bar-fill");
+    const fsBtn = document.querySelector("#fs-btn");
+    const config = {
+      dataUrl: "Build/WebBureau.data?v=" + buildRev,
+      frameworkUrl: "Build/WebBureau.framework.js?v=" + buildRev,
+      codeUrl: "Build/WebBureau.wasm?v=" + buildRev,
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "HIST 169",
+      productName: "Ghost God Go",
+      productVersion: "1.0-" + buildRev,
+      cacheControl: function () { return "no-store"; }
+    };
+    createUnityInstance(canvas, config, (p) => {
+      fill.style.width = Math.round(p * 100) + "%";
+    }).then((instance) => {
+      loading.style.display = "none";
+      fsBtn.addEventListener("click", () => instance.SetFullscreen(1));
+    }).catch((err) => {
+      loading.querySelector("p").textContent = "Load failed: " + err;
+    });
+  </script>
+</body>
+</html>

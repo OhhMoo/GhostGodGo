@@ -1,0 +1,13 @@
+/dist/
+/node_modules/
+/game-design-agent-skills/
+/docs/writing/
+.DS_Store
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db

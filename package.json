@@ -1,0 +1,11 @@
+{
+  "name": "ghost-god-go",
+  "private": true,
+  "scripts": {
+    "build:sprites": "node scripts/generate-pixel-art.mjs",
+    "unity:effects": "python3 game/unity/tools/make-bureau-effects.py",
+    "unity:open": "unity open game/unity --editor-version 6000.6.12f1 --accept-upgrades",
+    "unity:status": "unity status",
+    "unity:recompile": "unity recompile game/unity"
+  }
+}
